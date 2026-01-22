@@ -1,0 +1,86 @@
+2025-06-27 20:21:39,287 - INFO - 问卷 6FPQ 的正确率: 0.9912663755458515: 227/229
+2025-06-27 20:21:39,287 - INFO - 测定问卷 AB5C: ['Gregariousness', 'Friendliness', 'Assertiveness', 'Poise', 'Leadership', 'Provocativeness', 'Self-disclosure', 'Talkativeness', 'Sociability', 'Understanding', 'Warmth', 'Morality', 'Pleasantness', 'Empathy', 'Cooperation', 'Sympathy', 'Tenderness', 'Nurturance', 'Conscientiousness', 'Efficiency', 'Dutifulness', 'Purposefulness', 'Organization', 'Cautiousness', 'Rationality', 'Perfectionism', 'Orderliness', 'Stability', 'Happiness', 'Calmness', 'Moderation', 'Toughness', 'Impulse Control', 'Imperturbability', 'Cool-headedness', 'Tranquility', 'Intellect', 'Ingenuity', 'Reflection', 'Competence', 'Quickness', 'Introspection', 'Creativity', 'Imagination', 'Depth']
+2025-06-27 20:25:00,883 - INFO - 问卷 AB5C 的正确率: 0.9868421052631579: 450/456
+2025-06-27 20:25:00,883 - INFO - 测定问卷 AHS: ['Analytic Thinking', 'Holistic Thinking', 'Attention:Field', 'Attention:Parts', 'Causality:Interactionism', 'Causality:Dispositionism', 'Perception of Change:Cyclic', 'Perception of Change:Linear', 'Contradiction:Naive Dialecticism', 'Contradiction:Formal Logic']
+2025-06-27 20:25:04,444 - INFO - 问卷 AHS 的正确率: 0.625: 15/24
+2025-06-27 20:25:04,445 - INFO - 测定问卷 AVT: ['High-arousal positive affect']
+2025-06-27 20:25:04,662 - INFO - 维度 lowarousalpositiveaffect 不存在
+2025-06-27 20:25:04,662 - INFO - results.columns: Index(['perception', 'higharousalpositiveaffect'], dtype='object')
+2025-06-27 20:25:04,662 - INFO - 维度 lowarousalpositiveaffect 不存在
+2025-06-27 20:25:04,663 - INFO - results.columns: Index(['perception', 'higharousalpositiveaffect'], dtype='object')
+2025-06-27 20:25:04,663 - INFO - 维度 lowarousalpositiveaffect 不存在
+2025-06-27 20:25:04,663 - INFO - results.columns: Index(['perception', 'higharousalpositiveaffect'], dtype='object')
+2025-06-27 20:25:04,663 - INFO - 维度 lowarousalpositiveaffect 不存在
+2025-06-27 20:25:04,663 - INFO - results.columns: Index(['perception', 'higharousalpositiveaffect'], dtype='object')
+2025-06-27 20:25:04,663 - INFO - 维度 lowarousalpositiveaffect 不存在
+2025-06-27 20:25:04,663 - INFO - results.columns: Index(['perception', 'higharousalpositiveaffect'], dtype='object')
+2025-06-27 20:25:04,663 - INFO - 问卷 AVT 的正确率: 0.4444444444444444: 4/9
+2025-06-27 20:25:04,664 - INFO - 测定问卷 BIS_BAS: ['Drive', 'Fun Seeking', 'Reward Responsiveness', 'Behavioral Inhibition System', 'Behavioral Approach System']
+2025-06-27 20:25:05,970 - INFO - 问卷 BIS_BAS 的正确率: 0.95: 19/20
+2025-06-27 20:25:05,970 - INFO - 测定问卷 Barchard2001: ['Positive Expressivity', 'Negative Expressivity', 'attention to emotions', 'Emotion-based Decision-making', 'Responsive Joy', 'Responsive Distress', 'empathy']
+2025-06-27 20:25:11,868 - INFO - 问卷 Barchard2001 的正确率: 1.0: 68/68
+2025-06-27 20:25:11,868 - INFO - 测定问卷 Buss1980: ['Private Self-Consciousness', 'Public Self-consciousness', 'irrationalbeliefs']
+2025-06-27 20:25:12,770 - INFO - 问卷 Buss1980 的正确率: 1.0: 21/21
+2025-06-27 20:25:12,770 - INFO - 测定问卷 CAT-PD: ['Affective Lability', 'Anger', 'Anhedonia', 'Anxiousness', 'Callousness', 'Cognitive Problems', 'depression', 'dominance', 'Emotional Detachment', 'Exhibitionism', 'Fantasy Proneness', 'Grandiosity', 'anxiety', 'Hostile Aggression', 'Irresponsibility', 'Manipulativeness', 'Mistrust', 'Non-Perseverance', 'Non-Planfulness', 'Norm Violation', 'Peculiarity', 'Perfectionism', 'Relationship Insecurity', 'Rigidity', 'Risk Taking', 'Romantic Disinterest', 'Rudeness', 'Self Harm', 'Social Withdrawal', 'Submissiveness', 'Unusual Beliefs', 'Unusual Experiences', 'Workaholism', 'irrational beliefs', 'health anxiety']
+2025-06-27 20:26:19,523 - INFO - 问卷 CAT-PD 的正确率: 0.9619047619047619: 202/210
+2025-06-27 20:26:19,523 - INFO - 问卷 CES 没有perception
+2025-06-27 20:26:19,523 - INFO - 测定问卷 CSF: ['Desire to Gain Face', 'Fear of Losing Face', 'Consciousness of Social Face']
+2025-06-27 20:26:20,066 - INFO - 问卷 CSF 的正确率: 0.9090909090909091: 10/11
+2025-06-27 20:26:20,067 - INFO - 测定问卷 EACS: ['Emotional Processing', 'Emotional Expression']
+2025-06-27 20:26:20,350 - INFO - 问卷 EACS 的正确率: 1.0: 8/8
+2025-06-27 20:26:20,350 - INFO - 测定问卷 EES: ['Emotional expressiveness']
+2025-06-27 20:26:20,722 - INFO - 问卷 EES 的正确率: 1.0: 17/17
+2025-06-27 20:26:20,722 - INFO - 测定问卷 ERS: ['Cognitive reappraisal', 'Expressive suppression']
+2025-06-27 20:26:21,083 - INFO - 问卷 ERS 的正确率: 0.9: 9/10
+2025-06-27 20:26:21,084 - INFO - 测定问卷 FS: ['Psychosocial flourishing']
+2025-06-27 20:26:21,588 - INFO - 问卷 FS 的正确率: 1.0: 8/8
+2025-06-27 20:26:21,588 - INFO - 测定问卷 HEXACO: ['Sincerity', 'Fairness', 'Greed Avoidance?', 'Modesty', 'Fearfulness', 'Anxiety', 'Dependence', 'Sentimentality', 'Social Self-Esteem', 'Social Boldness', 'Sociability', 'Liveliness', 'forgiveness', 'Gentleness', 'Flexibility', 'Patience', 'Organization', 'Diligence', 'Perfectionism', 'Prudence', 'Aesthetic Appreciation', 'Inquisitiveness', 'Creativity', 'Unconventionality', 'Altruism']
+2025-06-27 20:26:46,196 - INFO - 问卷 HEXACO 的正确率: 0.97: 97/100
+2025-06-27 20:26:46,196 - INFO - 测定问卷 IRI: ['Perspective Taking', 'Fantasy', 'Empathic Concern', 'Personal Distress']
+2025-06-27 20:26:47,894 - INFO - 问卷 IRI 的正确率: 1.0: 28/28
+2025-06-27 20:26:47,894 - INFO - 测定问卷 JPI: ['Analytical', 'Complexity', 'Breadth of Interest', 'Innovation', 'Tolerance', 'Extroverted', 'Sociability', 'Social Confidence', 'Energy Level', 'Emotional', 'Empathy', 'Anxiety', 'Cooperativeness', 'Opportunistic', 'Risk Taking', 'Social Astuteness', 'Dependable', 'Organization', 'Traditional Values', 'Responsibility']
+2025-06-27 20:27:08,692 - INFO - 问卷 JPI 的正确率: 0.981651376146789: 107/109
+2025-06-27 20:27:08,692 - INFO - 问卷 LAQ__NEO-PI 没有perception
+2025-06-27 20:27:08,692 - INFO - 问卷 LOV 没有perception
+2025-06-27 20:27:08,692 - INFO - 测定问卷 LTO: ['Tradition', 'Planning', 'Long Term Orientation']
+2025-06-27 20:27:09,030 - INFO - 问卷 LTO 的正确率: 0.875: 7/8
+2025-06-27 20:27:09,031 - INFO - 测定问卷 LVI: ['Achievement', 'Belonging', 'Concern for the Environment', 'Concern for Others', 'Creativity', 'Financial Prosperity', 'Health and Activity', 'Humility', 'Independence', 'Loyalty to Family or Group', 'Privacy', 'Responsibility', 'Scientific Understanding', 'Spirituality']
+2025-06-27 20:27:14,956 - INFO - 问卷 LVI 的正确率: 1.0: 42/42
+2025-06-27 20:27:14,956 - INFO - 测定问卷 MFT08: ['Care', 'Fairness', 'Loyalty', 'Authority', 'Purity']
+2025-06-27 20:27:16,663 - INFO - 问卷 MFT08 的正确率: 1.0: 30/30
+2025-06-27 20:27:16,663 - INFO - 测定问卷 MFT23: ['Care', 'Equality', 'Proportionality', 'Loyalty', 'Authority', 'Purity']
+2025-06-27 20:27:19,270 - INFO - 问卷 MFT23 的正确率: 1.0: 36/36
+2025-06-27 20:27:19,270 - INFO - 问卷 MMS 没有perception
+2025-06-27 20:27:19,270 - INFO - 测定问卷 MPQ: ['Alienation', 'Control', 'Assertiveness', 'Neuroticism', 'Wellbeing', 'Harm Avoidance', 'Social Closeness', 'Traditionalism', 'Aggression', 'Achievement', 'Absorption']
+2025-06-27 20:27:27,547 - INFO - 问卷 MPQ 的正确率: 1.0: 78/78
+2025-06-27 20:27:27,548 - INFO - 测定问卷 NFCC1993: ['Preference for Order and Structure', 'Preference for Predictability', 'Decisiveness', 'Discomfort with Ambiguity', 'Closed-Mindedness', 'Need for Cognitive Closure']
+2025-06-27 20:27:31,532 - INFO - 问卷 NFCC1993 的正确率: 1.0: 43/43
+2025-06-27 20:27:31,532 - INFO - 测定问卷 NFCC2000: ['Preference for Order and Structure', 'Preference for Predictability', 'Decisiveness', 'Discomfort with Ambiguity', 'Closed-Mindedness', 'Need for Cognitive Closure']
+2025-06-27 20:27:33,272 - INFO - 问卷 NFCC2000 的正确率: 1.0: 20/20
+2025-06-27 20:27:33,272 - INFO - 测定问卷 PSS: ['Tendency to preceive stress']
+2025-06-27 20:27:33,498 - INFO - 问卷 PSS 的正确率: 1.0: 10/10
+2025-06-27 20:27:33,498 - INFO - 测定问卷 PVQ40: ['Conformity', 'Tradition', 'Benevolence', 'Universalism', 'Self-Direction', 'Stimulation', 'Hedonism', 'Achievement', 'Power', 'Security', 'Self-Transcendence', 'Self-Enhancement', 'Openness to Change', 'Conservation', 'Dependability', 'Caring', 'Tolerance', 'Concern', 'Nature', 'Humility', 'Conformity:Interpersonal', 'Conformity:Rules', 'Security:Societal', 'Security:Personal', 'Face', 'Power:Resources', 'Power:Dominance', 'Self-Direction:Action', 'Self-Direction:Thought']
+2025-06-27 20:27:46,527 - INFO - 问卷 PVQ40 的正确率: 1.0: 40/40
+2025-06-27 20:27:46,527 - INFO - 问卷 PVSAM 没有perception
+2025-06-27 20:27:46,527 - INFO - 测定问卷 R: ['Resilience']
+2025-06-27 20:27:47,102 - INFO - 问卷 R 的正确率: 1.0: 25/25
+2025-06-27 20:27:47,102 - INFO - 问卷 RV 没有perception
+2025-06-27 20:27:47,102 - INFO - 测定问卷 SA: ['Social Cynicism', 'Reward for Application', 'Social Complexity', 'Fate Determinism', 'Fate Alterability', 'Fate Control', 'Religiosity']
+2025-06-27 20:27:55,386 - INFO - 问卷 SA 的正确率: 1.0: 97/97
+2025-06-27 20:27:55,386 - INFO - 测定问卷 SAS: ['Anxiety disorder']
+2025-06-27 20:27:55,754 - INFO - 问卷 SAS 的正确率: 1.0: 20/20
+2025-06-27 20:27:55,754 - INFO - 测定问卷 SOV: ['Theoretical', 'Economic', 'Social', 'Political', 'Aesthetic', 'Religious']
+2025-06-27 20:28:07,967 - INFO - 问卷 SOV 的正确率: 1.0: 120/120
+2025-06-27 20:28:07,967 - INFO - 问卷 SVO 没有perception
+2025-06-27 20:28:07,967 - INFO - 问卷 SVS 没有perception
+2025-06-27 20:28:07,968 - INFO - 测定问卷 SWLS: ['Satisfaction with life', 'Positive coping', 'Sense of control']
+2025-06-27 20:28:08,274 - INFO - 问卷 SWLS 的正确率: 1.0: 5/5
+2025-06-27 20:28:08,274 - INFO - 问卷 TCI 没有perception
+2025-06-27 20:28:08,274 - INFO - 测定问卷 UA: ['Uncertainty Avoidance']
+2025-06-27 20:28:08,695 - INFO - 问卷 UA 的正确率: 1.0: 17/17
+2025-06-27 20:28:08,696 - INFO - 问卷 VHMD 没有perception
+2025-06-27 20:28:08,696 - INFO - 问卷 VSD 没有perception
+2025-06-27 20:28:08,696 - INFO - 测定问卷 VSM13: ['Power Distance', 'Individualism', 'Collectivism', 'Masculinity', 'Femininity', 'Uncertainty Avoidance', 'Long Term Orientation', 'Short Term Orientation', 'Indulgence', 'Restraint']
+2025-06-27 20:28:11,081 - INFO - 问卷 VSM13 的正确率: 0.375: 9/24
+2025-06-27 20:28:11,082 - INFO - 测定问卷 ZSC: ['Belief in Zero-sum Game', 'Belief in Joint Profit Exchange']
+2025-06-27 20:28:11,519 - INFO - 问卷 ZSC 的正确率: 0.8333333333333334: 10/12

@@ -1,0 +1,5 @@
+Neuroticism
+Extraversion
+Openness to experience
+Agreeableness
+Conscientiousness

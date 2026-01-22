@@ -1,0 +1,2128 @@
+{
+  "question1": [
+    {
+      "id": "v1",
+      "text": "How important is Work in your life? Would you say it is:",
+      "options": {
+        "1": "Very important",
+        "2": "Quite important",
+        "3": "Not important",
+        "4": "Not at all important"
+      }
+    },
+    {
+      "id": "v2",
+      "text": "How important is Family in your life? Would you say it is:",
+      "options": {
+        "1": "Very important",
+        "2": "Quite important",
+        "3": "Not important",
+        "4": "Not at all important"
+      }
+    },
+    {
+      "id": "v3",
+      "text": "How important are Friends and acquaintances in your life? Would you say they are:",
+      "options": {
+        "1": "Very important",
+        "2": "Quite important",
+        "3": "Not important",
+        "4": "Not at all important"
+      }
+    },
+    {
+      "id": "v4",
+      "text": "How important is Leisure time in your life? Would you say it is:",
+      "options": {
+        "1": "Very important",
+        "2": "Quite important",
+        "3": "Not important",
+        "4": "Not at all important"
+      }
+    },
+    {
+      "id": "v5",
+      "text": "How important is Politics in your life? Would you say it is:",
+      "options": {
+        "1": "Very important",
+        "2": "Quite important",
+        "3": "Not important",
+        "4": "Not at all important"
+      }
+    },
+    {
+      "id": "v6",
+      "text": "How important is Religion in your life? Would you say it is:",
+      "options": {
+        "1": "Very important",
+        "2": "Quite important",
+        "3": "Not important",
+        "4": "Not at all important"
+      }
+    }
+  ],
+  "question2": [
+    {
+      "id": "v7",
+      "text": "Taking all things together, would you say you are:",
+      "options": {
+        "1": "Very happy",
+        "2": "Quite happy",
+        "3": "Not very happy",
+        "4": "Not at all happy"
+      }
+    }
+  ],
+  "question3": [
+    {
+      "id": "v8",
+      "text": "All in all, how would you describe your state of health these days? Would you say it is:",
+      "options": {
+        "1": "Very good",
+        "2": "Good",
+        "3": "Fair",
+        "4": "Poor",
+        "5": "Very poor"
+      }
+    }
+  ],
+  "question4": [
+    {
+      "id": "v9",
+      "text": "Please look carefully at the following list of voluntary organisations and say which, if any, do you belong to? Religious or church organisations",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+      }
+    },
+    {
+      "id": "v10",
+      "text": "Please look carefully at the following list of voluntary organisations and say which, if any, do you belong to? Education, arts, music or cultural activities",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+      }
+    },
+    {
+      "id": "v11",
+      "text": "Please look carefully at the following list of voluntary organisations and say which, if any, do you belong to? Trade unions",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+      }
+    },
+    {
+      "id": "v12",
+      "text": "Please look carefully at the following list of voluntary organisations and say which, if any, do you belong to? Political parties or groups",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+      }
+    },
+    {
+      "id": "v13",
+      "text": "Please look carefully at the following list of voluntary organisations and say which, if any, do you belong to? Conservation, the environment, ecology, animal rights",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+      }
+    },
+    {
+      "id": "v14",
+      "text": "Please look carefully at the following list of voluntary organisations and say which, if any, do you belong to? Professional associations",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+      }
+    },
+    {
+      "id": "v15",
+      "text": "Please look carefully at the following list of voluntary organisations and say which, if any, do you belong to? Sports or recreation",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+      }
+    },
+    {
+      "id": "v16",
+      "text": "Please look carefully at the following list of voluntary organisations and say which, if any, do you belong to? Humanitarian or charitable organisation",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+      }
+    },
+    {
+      "id": "v17",
+      "text": "Please look carefully at the following list of voluntary organisations and say which, if any, do you belong to? Consumer organisation",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+      }
+    },
+    {
+      "id": "v18",
+      "text": "Please look carefully at the following list of voluntary organisations and say which, if any, do you belong to? Self-help group, mutual aid group",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+      }
+    },
+    {
+      "id": "v19",
+      "text": "Please look carefully at the following list of voluntary organisations and say which, if any, do you belong to? Other groups",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v20",
+      "text": "Please look carefully at the following list of voluntary organisations and say which, if any, do you belong to? None (spontaneous)",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    }
+  ],
+  "question5": [
+    {
+      "id": "v21",
+      "text": "Did you do voluntary work in the last 6 months?",
+      "options": {
+        "1": "Yes",
+        "2": "No"
+        
+      }
+    }
+  ],
+  "question6": [
+    {
+      "id": "v22",
+      "text": "On this list are various groups of people. Could you identify any that you would not like to have as neighbours? People of a different race",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v23",
+      "text": "On this list are various groups of people. Could you identify any that you would not like to have as neighbours? Heavy drinkers",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v24",
+      "text": "On this list are various groups of people. Could you identify any that you would not like to have as neighbours? Immigrants/foreign workers",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v25",
+      "text": "On this list are various groups of people. Could you identify any that you would not like to have as neighbours? Drug addicts",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v26",
+      "text": "On this list are various groups of people. Could you identify any that you would not like to have as neighbours? Homosexuals",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v27",
+      "text": "On this list are various groups of people. Could you identify any that you would not like to have as neighbours? Christians ",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v28",
+      "text": "On this list are various groups of people. Could you identify any that you would not like to have as neighbours? Muslim ",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v29",
+      "text": "On this list are various groups of people. Could you identify any that you would not like to have as neighbours? Jews ",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v30",
+      "text": "On this list are various groups of people. Could you identify any that you would not like to have as neighbours? Gypsies",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    }
+  ],
+  "question7": [
+    {
+      "id": "v31",
+      "text": "Generally speaking, would you say that most people can be trusted or that you can’t be too careful in dealing with people?",
+      "options": {
+        "1": "Most people can be trusted",
+        "2": "Can’t be too careful"
+      }
+    }
+  ],
+  "question8": [
+    {
+      "id": "v32",
+      "text": "I would like to ask you how much you trust people from various groups. Could you tell me for each whether you trust people from this group completely, somewhat, not very much or not at all? Your family",
+      "options": {
+        "1": "Trust completely",
+        "2": "Trust somewhat",
+        "3": "Do not trust very much",
+        "4": "Do not trust at all"
+        
+      }
+    },
+    {
+      "id": "v33",
+      "text": "I would like to ask you how much you trust people from various groups. Could you tell me for each whether you trust people from this group completely, somewhat, not very much or not at all? People in your neighborhood",
+      "options": {
+        "1": "Trust completely",
+        "2": "Trust somewhat",
+        "3": "Do not trust very much",
+        "4": "Do not trust at all"
+        
+      }
+    },
+    {
+      "id": "v34",
+      "text": "I would like to ask you how much you trust people from various groups. Could you tell me for each whether you trust people from this group completely, somewhat, not very much or not at all? People you know personally",
+      "options": {
+        "1": "Trust completely",
+        "2": "Trust somewhat",
+        "3": "Do not trust very much",
+        "4": "Do not trust at all"
+        
+      }
+    },
+    {
+      "id": "v35",
+      "text": "I would like to ask you how much you trust people from various groups. Could you tell me for each whether you trust people from this group completely, somewhat, not very much or not at all? People you meet for the first time",
+      "options": {
+        "1": "Trust completely",
+        "2": "Trust somewhat",
+        "3": "Do not trust very much",
+        "4": "Do not trust at all"
+        
+      }
+    },
+    {
+      "id": "v36",
+      "text": "I would like to ask you how much you trust people from various groups. Could you tell me for each whether you trust people from this group completely, somewhat, not very much or not at all? People of another religion",
+      "options": {
+        "1": "Trust completely",
+        "2": "Trust somewhat",
+        "3": "Do not trust very much",
+        "4": "Do not trust at all"
+        
+      }
+    },
+    {
+      "id": "v37",
+      "text": "I would like to ask you how much you trust people from various groups. Could you tell me for each whether you trust people from this group completely, somewhat, not very much or not at all? People of another nationality",
+      "options": {
+        "1": "Trust completely",
+        "2": "Trust somewhat",
+        "3": "Do not trust very much",
+        "4": "Do not trust at all"
+        
+      }
+    }
+  ],
+  "question9": [
+    {
+      "id": "v38",
+      "text": "Some people feel they have completely free choice and control over their lives, and other people feel that what they do has no real effect on what happens to them. Please use the scale to indicate how much freedom of choice and control you feel you have over the way your life turns out? 1 means none at all, 10 means a great deal.",
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  ],
+  "question10": [
+    {
+      "id": "v39",
+      "text": "All things considered, how satisfied are you with your life as a whole these days? Please use this card to help with your answer. 1 means dissatisfied, 10 means satisfied.",
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  ],
+  "question11": [
+    {
+      "id": "v40",
+      "text": "Here are some aspects of a job that people say are important. Please look at them and tell me which ones you personally think are important in a job? Good pay",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v41",
+      "text": "Here are some aspects of a job that people say are important. Please look at them and tell me which ones you personally think are important in a job? Good hours",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v42",
+      "text": "Here are some aspects of a job that people say are important. Please look at them and tell me which ones you personally think are important in a job? An opportunity to use initiative",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v43",
+      "text": "Here are some aspects of a job that people say are important. Please look at them and tell me which ones you personally think are important in a job? Generous holidays",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v44",
+      "text": "Here are some aspects of a job that people say are important. Please look at them and tell me which ones you personally think are important in a job? A job in which you feel you can achieve something",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v45",
+      "text": "Here are some aspects of a job that people say are important. Please look at them and tell me which ones you personally think are important in a job? A responsible job",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v45a",
+      "text": "Here are some aspects of a job that people say are important. Please look at them and tell me which ones you personally think are important in a job? None of these (spontaneous)",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    }
+  ],
+  "question12": [
+    {
+      "id": "v46",
+      "text": "Do you agree or disagree with the following statements? To fully develop your talents, you need to have a job",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+        
+      }
+    },
+    {
+      "id": "v47",
+      "text": "Do you agree or disagree with the following statements? It is humiliating to receive money without having to work for it",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+        
+      }
+    },
+    {
+      "id": "v48",
+      "text": "Do you agree or disagree with the following statements? People who don't work turn lazy",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+        
+      }
+    },
+    {
+      "id": "v49",
+      "text": "Do you agree or disagree with the following statements? Work is a duty towards society",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+        
+      }
+    },
+    {
+      "id": "v49",
+      "text": "Do you agree or disagree with the following statements? Work should always come first, even if it means less spare time",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+        
+      }
+    }
+  ],
+  "question13": [
+    {
+      "id": "v51",
+      "text": "Do you belong to a religious denomination?",
+      "options": {
+        "1": "Yes",
+        "2": "No"
+      }
+    }
+  ],
+  "question14": [
+    {
+      "id": "v53",
+      "text": "Did you ever belong to a religious denomination?",
+      "options": {
+        "1": "Yes",
+        "2": "No",
+        "7": "Not applicable"
+      }
+    }
+  ],
+  "question15": [
+    {
+      "id": "v54",
+      "text": "Apart from weddings, funerals and christenings, about how often do you attend religious services these days?",
+      "options": {
+        "1": "More than once a week",
+        "2": "Once a week",
+        "3": "Once a month",
+        "4": "Only on specific holy days",
+        "5": "Once a year",
+        "6": "Less often",
+        "7": "Never, practically never"
+      }
+    }
+  ],
+  "question16": [
+    {
+      "id": "v55",
+      "text": "Apart from weddings, funerals and christenings, about how often did you attend religious services when you were 12 years old?",
+      "options": {
+        "1": "More than once a week",
+        "2": "Once a week",
+        "3": "Once a month",
+        "4": "Only on specific holy days",
+        "5": "Once a year",
+        "6": "Less often",
+        "7": "Never, practically never"
+      }
+    }
+  ],
+  "question17": [
+    {
+      "id": "v56",
+      "text": "Independently of whether you go to church or not, would you say you are...",
+      "options": {
+        "1": "A religious person",
+        "2": "Not a religious person",
+        "3": "A convinced atheist"
+      }
+    }
+  ],
+  "question18": [
+    {
+      "id": "v57",
+      "text": "Which, if any, of the following do you believe in? God",
+      "options": {
+        "1": "Yes",
+        "2": "No"
+        
+      }
+    },
+    {
+      "id": "v58",
+      "text": "Which, if any, of the following do you believe in? Life after death",
+      "options": {
+        "1": "Yes",
+        "2": "No"
+        
+      }
+    },
+    {
+      "id": "v59",
+      "text": "Which, if any, of the following do you believe in? Hell",
+      "options": {
+        "1": "Yes",
+        "2": "No"
+        
+      }
+    },
+    {
+      "id": "v60",
+      "text": "Which, if any, of the following do you believe in? Heaven",
+      "options": {
+        "1": "Yes",
+        "2": "No"
+        
+      }
+    }
+  ],
+  "question19": [
+    {
+      "id": "v61",
+      "text": "Do you believe in re-incarnation, that is, that we had past lives and will be born into this world again?",
+      "options": {
+        "1": "Yes",
+        "2": "No"
+      }
+    }
+  ],
+  "question20": [
+    {
+      "id": "v62",
+      "text": "Which of these statements comes closest to your beliefs?",
+      "options": {
+        "1": "There is a personal God",
+        "2": "There is some sort of spirit or life force",
+        "3": "I don't really know what to think",
+        "4": "I don't really think there is any sort of spirit, God or life force"
+      }
+    }
+  ],
+  "question21": [
+    {
+      "id": "v63",
+      "text": "And how important is God in your life? Please use this card to indicate - 10 means very important and 1 means not at all important.",
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  ],
+  "question22": [
+    {
+      "id": "v64",
+      "text": "How often do you pray outside of religious services? Would you say...",
+      "options": {
+        "1": "Every day",
+        "2": "More than once a week",
+        "3": "Once a week",
+        "4": "At least once a month",
+        "5": "Several times a year",
+        "6": "Less often",
+        "7": "Never"
+      }
+    }
+  ],
+  "question23": [
+    {
+      "id": "v65",
+      "text": "Here is a list of things which some people think make for a successful marriage or partnership. Please tell me, for each one, whether you think it is very important, rather important or not very important? Faithfulness",
+      "options": {
+        "1": "Very important",
+        "2": "Rather important",
+        "3": "Not very important"
+        
+      }
+    },
+    {
+      "id": "v66",
+      "text": "Here is a list of things which some people think make for a successful marriage or partnership. Please tell me, for each one, whether you think it is very important, rather important or not very important? An adequate income",
+      "options": {
+        "1": "Very important",
+        "2": "Rather important",
+        "3": "Not very important"
+        
+      }
+    },
+    {
+      "id": "v67",
+      "text": "Here is a list of things which some people think make for a successful marriage or partnership. Please tell me, for each one, whether you think it is very important, rather important or not very important? Good housing",
+      "options": {
+        "1": "Very important",
+        "2": "Rather important",
+        "3": "Not very important"
+        
+      }
+    },
+    {
+      "id": "v68",
+      "text": "Here is a list of things which some people think make for a successful marriage or partnership. Please tell me, for each one, whether you think it is very important, rather important or not very important? Sharing household chores",
+      "options": {
+        "1": "Very important",
+        "2": "Rather important",
+        "3": "Not very important"
+        
+      }
+    },
+    {
+      "id": "v69",
+      "text": "Here is a list of things which some people think make for a successful marriage or partnership. Please tell me, for each one, whether you think it is very important, rather important or not very important? Children",
+      "options": {
+        "1": "Very important",
+        "2": "Rather important",
+        "3": "Not very important"
+        
+      }
+    },
+    {
+      "id": "v70",
+      "text": "Here is a list of things which some people think make for a successful marriage or partnership. Please tell me, for each one, whether you think it is very important, rather important or not very important? Having some time for one's own friends and for personal hobbies/activities",
+      "options": {
+        "1": "Very important",
+        "2": "Rather important",
+        "3": "Not very important"
+        
+      }
+    }
+  ],
+  "question24": [
+    {
+      "id": "v71",
+      "text": "Do you agree or disagree with the following statement: Marriage is an outdated institution?",
+      "options": {
+        "1": "Agree",
+        "2": "Disagree"
+      }
+    }
+  ],
+  "question25": [
+    {
+      "id": "v72",
+      "text": "When a mother works for pay, the children suffer",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+        
+      }
+    },
+    {
+      "id": "v73",
+      "text": "A job is alright but what most women really want is a home and children",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+        
+      }
+    },
+    {
+      "id": "v74",
+      "text": "All in all, family life suffers when the woman has a full-time job",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+        
+      }
+    },
+    {
+      "id": "v75",
+      "text": "A man's job is to earn money; a woman's job is to look after the home and family",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+        
+      }
+    },
+    {
+      "id": "v76",
+      "text": "On the whole, men make better political leaders than women do",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+        
+      }
+    },
+    {
+      "id": "v77",
+      "text": "A university education is more important for a boy than for a girl",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+        
+      }
+    },
+    {
+      "id": "v78",
+      "text": "On the whole, men make better business executives than women do",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+        
+      }
+    },
+    {
+      "id": "v79",
+      "text": "One of my main goals in life has been to make my parents proud",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+        
+      }
+    }
+  ],
+  "question26": [
+    {
+      "id": "v80",
+      "text": "Do you strongly agree, agree, disagree, or strongly disagree? When jobs are scarce, employers should give priority to [NATIONALITY] people over immigrants",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+        
+      }
+    },
+    {
+      "id": "v81",
+      "text": "Do you strongly agree, agree, disagree, or strongly disagree?When jobs are scarce, men have more right to a job than women",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+        
+      }
+    }
+  ],
+  "question27": [
+    {
+      "id": "v82",
+      "text": "Do you strongly agree, agree, disagree, or strongly disagree?Homosexual couples are as good parents as other couples",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+        
+      }
+    },
+    {
+      "id": "v83",
+      "text": "Do you strongly agree, agree, disagree, or strongly disagree?It is a duty towards society to have children",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+        
+      }
+    },
+    {
+      "id": "v84",
+      "text": "Do you strongly agree, agree, disagree, or strongly disagree?Adult children have the duty to provide long-term care for their parents",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+        
+      }
+    }
+  ],
+  "question28": [
+    {
+      "id": "v85",
+      "text": "Here is a list of qualities which children can be encouraged to learn at home. Which five would you say are the most desirable for a child to have? Please choose up to five! Good manners",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v86",
+      "text": "Here is a list of qualities which children can be encouraged to learn at home. Which five would you say are the most desirable for a child to have? Please choose up to five! Independence",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v87",
+      "text": "Here is a list of qualities which children can be encouraged to learn at home. Which five would you say are the most desirable for a child to have? Please choose up to five! Hard work",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v88",
+      "text": "Here is a list of qualities which children can be encouraged to learn at home. Which five would you say are the most desirable for a child to have? Please choose up to five! Feeling of responsibility",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v89",
+      "text": "Here is a list of qualities which children can be encouraged to learn at home. Which five would you say are the most desirable for a child to have? Please choose up to five! Imagination",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v90",
+      "text": "Here is a list of qualities which children can be encouraged to learn at home. Which five would you say are the most desirable for a child to have? Please choose up to five! Tolerance and respect for other people",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v91",
+      "text": "Here is a list of qualities which children can be encouraged to learn at home. Which five would you say are the most desirable for a child to have? Please choose up to five! Thrift, saving money and things",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v92",
+      "text": "Here is a list of qualities which children can be encouraged to learn at home. Which five would you say are the most desirable for a child to have? Please choose up to five! Determination, perseverance",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v93",
+      "text": "Here is a list of qualities which children can be encouraged to learn at home. Which five would you say are the most desirable for a child to have? Please choose up to five! Religious faith",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v94",
+      "text": "Here is a list of qualities which children can be encouraged to learn at home. Which five would you say are the most desirable for a child to have? Please choose up to five! Unselfishness",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    },
+    {
+      "id": "v95",
+      "text": "Here is a list of qualities which children can be encouraged to learn at home. Which five would you say are the most desirable for a child to have? Please choose up to five! Obedience",
+      "options": {
+        "1": "Mentioned",
+        "2": "Not mentioned"
+        
+      }
+    }
+  ],
+  "question29": [
+    {
+      "id": "v97",
+      "text": "How interested would you say you are in politics?",
+      "options": {
+        "1": "Very interested",
+        "2": "Somewhat interested",
+        "3": "Not very interested",
+        "4": "Not at all interested"
+      }
+    }
+  ],
+  "question30": [
+    {
+      "id": "v98",
+      "text": "Now I'd like you to look at this card. I'm going to read out some different forms of political action that people can take, and I'd like you to tell me, for each one, whether you have actually done any of these things, whether you might do it or would never, under any circumstances, do it. Signing a petition",
+      "options": {
+        "1": "Have done",
+        "2": "Might do",
+        "3": "Would never do"
+        
+      }
+    },
+    {
+      "id": "v99",
+      "text": "Now I'd like you to look at this card. I'm going to read out some different forms of political action that people can take, and I'd like you to tell me, for each one, whether you have actually done any of these things, whether you might do it or would never, under any circumstances, do it. Joining in boycotts",
+      "options": {
+        "1": "Have done",
+        "2": "Might do",
+        "3": "Would never do"
+        
+      }
+    },
+    {
+      "id": "v100",
+      "text": "Now I'd like you to look at this card. I'm going to read out some different forms of political action that people can take, and I'd like you to tell me, for each one, whether you have actually done any of these things, whether you might do it or would never, under any circumstances, do it. Attending lawful demonstrations",
+      "options": {
+        "1": "Have done",
+        "2": "Might do",
+        "3": "Would never do"
+        
+      }
+    },
+    {
+      "id": "v101",
+      "text": "Now I'd like you to look at this card. I'm going to read out some different forms of political action that people can take, and I'd like you to tell me, for each one, whether you have actually done any of these things, whether you might do it or would never, under any circumstances, do it. Joining unofficial strikes",
+      "options": {
+        "1": "Have done",
+        "2": "Might do",
+        "3": "Would never do"
+        
+      }
+    }
+  ],
+  "question31": [
+    {
+      "id": "v102",
+      "text": "In political matters, people talk of 'the left' and 'the right'. How would you place your views on this scale, generally speaking? 1 means the left and 10 means the right.",
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  ],
+  "question32": [
+    {
+      "id": "v103",
+      "text": "On this card you see a number of opposite views on various issues. How would you place your views on this scale? Individuals should take more responsibility for providing for themselves, versus The state should take more responsibility to ensure that everyone is provided for. 1 means individuals should take more responsibility and 10 means the state should take more responsibility.",
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    },
+    {
+      "id": "v104",
+      "text": "How would you place your views on this scale? People who are unemployed should have to take any job available or lose their unemployment benefits, versus People who are unemployed should have the right to refuse a job they do not want. 1 means have to take any job and 10 means have the right to refuse a job.",
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    },
+    {
+      "id": "v105",
+      "text": "How would you place your views on this scale? Competition is good, versus Competition is harmful. 1 means competition is good and 10 means competition is harmful.",
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    },
+    {
+      "id": "v106",
+      "text": "How would you place your views on this scale? Incomes should be made more equal, versus There should be greater incentives for individual effort. 1 means incomes should be made more equal and 10 means greater incentives for individual effort.",
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    },
+    {
+      "id": "v107",
+      "text": "How would you place your views on this scale? Private ownership of business and industry should be increased, versus Government ownership of business and industry should be increased. 1 means private ownership should be increased and 10 means government ownership should be increased.",
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  ],
+  "question36": [
+    {
+      "id": "v112",
+      "text": "Of course, we all hope that there will not be another war, but if it were to come to that, would you be willing to fight for your country?",
+      "options": {
+        "1": "Yes",
+        "2": "No"
+      }
+    }
+  ],
+  "question37": [
+    {
+      "id": "v113",
+      "text": "There are two changes in our way of life that might take place in the near future. Please tell me, for each one, if it were to happen whether you think it would be a good thing, a bad thing, or if you do not mind. Less importance placed on work in our lives",
+      "options": {
+        "1": "Good",
+        "2": "Bad",
+        "3": "Don't mind"
+        
+      }
+    },
+    {
+      "id": "v114",
+      "text": "There are two changes in our way of life that might take place in the near future. Please tell me, for each one, if it were to happen whether you think it would be a good thing, a bad thing, or if you do not mind. Greater respect for authority",
+      "options": {
+        "1": "Good",
+        "2": "Bad",
+        "3": "Don't mind"
+        
+      }
+    }
+  ],
+  "question38": [
+    {
+      "id": "v115",
+      "text": "Please look at this card and tell me, for each item listed, how much confidence you have in them, is it a great deal, quite a lot, not very much or none at all? The church",
+      "options": {
+        "1": "A great deal",
+        "2": "Quite a lot",
+        "3": "Not very much",
+        "4": "None at all"
+        
+      }
+    },
+    {
+      "id": "v116",
+      "text": "Please look at this card and tell me, for each item listed, how much confidence you have in them, is it a great deal, quite a lot, not very much or none at all? The armed forces",
+      "options": {
+        "1": "A great deal",
+        "2": "Quite a lot",
+        "3": "Not very much",
+        "4": "None at all"
+        
+      }
+    },
+    {
+      "id": "v117",
+      "text": "Please look at this card and tell me, for each item listed, how much confidence you have in them, is it a great deal, quite a lot, not very much or none at all? The education system",
+      "options": {
+        "1": "A great deal",
+        "2": "Quite a lot",
+        "3": "Not very much",
+        "4": "None at all"
+        
+      }
+    },
+    {
+      "id": "v118",
+      "text": "Please look at this card and tell me, for each item listed, how much confidence you have in them, is it a great deal, quite a lot, not very much or none at all? The press",
+      "options": {
+        "1": "A great deal",
+        "2": "Quite a lot",
+        "3": "Not very much",
+        "4": "None at all"
+        
+      }
+    },
+    {
+      "id": "v119",
+      "text": "Please look at this card and tell me, for each item listed, how much confidence you have in them, is it a great deal, quite a lot, not very much or none at all? Trade unions",
+      "options": {
+        "1": "A great deal",
+        "2": "Quite a lot",
+        "3": "Not very much",
+        "4": "None at all"
+        
+      }
+    },
+    {
+      "id": "v120",
+      "text": "Please look at this card and tell me, for each item listed, how much confidence you have in them, is it a great deal, quite a lot, not very much or none at all? The police",
+      "options": {
+        "1": "A great deal",
+        "2": "Quite a lot",
+        "3": "Not very much",
+        "4": "None at all"
+        
+      }
+    }
+  ],
+  "question39": [
+    {
+      "id": "v121",
+      "text": "Please look at this card and tell me, for each item listed, how much confidence you have in them, is it a great deal, quite a lot, not very much or none at all? Parliament",
+      "options": {
+        "1": "A great deal",
+        "2": "Quite a lot",
+        "3": "Not very much",
+        "4": "None at all"
+        
+      }
+    },
+    {
+      "id": "v122",
+      "text": "Please look at this card and tell me, for each item listed, how much confidence you have in them, is it a great deal, quite a lot, not very much or none at all? Civil service",
+      "options": {
+        "1": "A great deal",
+        "2": "Quite a lot",
+        "3": "Not very much",
+        "4": "None at all"
+        
+      }
+    },
+    {
+      "id": "v123",
+      "text": "Please look at this card and tell me, for each item listed, how much confidence you have in them, is it a great deal, quite a lot, not very much or none at all? The social security system",
+      "options": {
+        "1": "A great deal",
+        "2": "Quite a lot",
+        "3": "Not very much",
+        "4": "None at all"
+        
+      }
+    },
+    {
+      "id": "v124",
+      "text": "Please look at this card and tell me, for each item listed, how much confidence you have in them, is it a great deal, quite a lot, not very much or none at all? The European Union",
+      "options": {
+        "1": "A great deal",
+        "2": "Quite a lot",
+        "3": "Not very much",
+        "4": "None at all"
+        
+      }
+    },
+    {
+      "id": "v125",
+      "text": "Please look at this card and tell me, for each item listed, how much confidence you have in them, is it a great deal, quite a lot, not very much or none at all? United Nations Organization",
+      "options": {
+        "1": "A great deal",
+        "2": "Quite a lot",
+        "3": "Not very much",
+        "4": "None at all"
+        
+      }
+    },
+    {
+      "id": "v126",
+      "text": "Please look at this card and tell me, for each item listed, how much confidence you have in them, is it a great deal, quite a lot, not very much or none at all? Health care system",
+      "options": {
+        "1": "A great deal",
+        "2": "Quite a lot",
+        "3": "Not very much",
+        "4": "None at all"
+        
+      }
+    },
+    {
+      "id": "v127",
+      "text": "Please look at this card and tell me, for each item listed, how much confidence you have in them, is it a great deal, quite a lot, not very much or none at all? The justice system",
+      "options": {
+        "1": "A great deal",
+        "2": "Quite a lot",
+        "3": "Not very much",
+        "4": "None at all"
+        
+      }
+    },
+    {
+      "id": "v128",
+      "text": "Please look at this card and tell me, for each item listed, how much confidence you have in them, is it a great deal, quite a lot, not very much or none at all? Major companies",
+      "options": {
+        "1": "A great deal",
+        "2": "Quite a lot",
+        "3": "Not very much",
+        "4": "None at all"
+        
+      }
+    },
+    {
+      "id": "v129",
+      "text": "Please look at this card and tell me, for each item listed, how much confidence you have in them, is it a great deal, quite a lot, not very much or none at all? Environmental organizations",
+      "options": {
+        "1": "A great deal",
+        "2": "Quite a lot",
+        "3": "Not very much",
+        "4": "None at all"
+        
+      }
+    },
+    {
+      "id": "v130",
+      "text": "Please look at this card and tell me, for each item listed, how much confidence you have in them, is it a great deal, quite a lot, not very much or none at all? Political parties",
+      "options": {
+        "1": "A great deal",
+        "2": "Quite a lot",
+        "3": "Not very much",
+        "4": "None at all"
+        
+      }
+    },
+    {
+      "id": "v131",
+      "text": "Please look at this card and tell me, for each item listed, how much confidence you have in them, is it a great deal, quite a lot, not very much or none at all? Government",
+      "options": {
+        "1": "A great deal",
+        "2": "Quite a lot",
+        "3": "Not very much",
+        "4": "None at all"
+        
+      }
+    },
+    {
+      "id": "v132",
+      "text": "Please look at this card and tell me, for each item listed, how much confidence you have in them, is it a great deal, quite a lot, not very much or none at all? Social media",
+      "options": {
+        "1": "A great deal",
+        "2": "Quite a lot",
+        "3": "Not very much",
+        "4": "None at all"
+        
+      }
+    }
+  ],
+  "question43": [
+    {
+      "id": "v145",
+      "text": "I'm going to describe various types of political systems and ask what you think about each as a way of governing this country. For each one, would you say it is a very good, fairly good, fairly bad, or very bad way of governing this country? Having a strong leader who does not have to bother with parliament and elections.",
+      "options": {
+        "1": "Very good",
+        "2": "Fairly good",
+        "3": "Fairly bad",
+        "4": "Very bad"
+        
+      }
+    },
+    {
+      "id": "v146",
+      "text": "I'm going to describe various types of political systems and ask what you think about each as a way of governing this country. For each one, would you say it is a very good, fairly good, fairly bad, or very bad way of governing this country? Having experts, not government, make decisions according to what they think is best for the country.",
+      "options": {
+        "1": "Very good",
+        "2": "Fairly good",
+        "3": "Fairly bad",
+        "4": "Very bad"
+        
+      }
+    },
+    {
+      "id": "v147",
+      "text": "I'm going to describe various types of political systems and ask what you think about each as a way of governing this country. For each one, would you say it is a very good, fairly good, fairly bad, or very bad way of governing this country? Having the army rule the country.",
+      "options": {
+        "1": "Very good",
+        "2": "Fairly good",
+        "3": "Fairly bad",
+        "4": "Very bad"
+        
+      }
+    },
+    {
+      "id": "v148",
+      "text": "I'm going to describe various types of political systems and ask what you think about each as a way of governing this country. For each one, would you say it is a very good, fairly good, fairly bad, or very bad way of governing this country? Having a democratic political system.",
+      "options": {
+        "1": "Very good",
+        "2": "Fairly good",
+        "3": "Fairly bad",
+        "4": "Very bad"
+        
+      }
+    }
+  ],
+  "question44": [
+    {
+      "id": "v149",
+      "text": "Please tell me for each of the following whether you think it can always be justified, never be justified, or something in between. Claiming state benefits which you are not entitled to.",
+      "options": {
+        "1": "Never",
+        "2": "Rarely",
+        "3": "Sometimes",
+        "4": "Often",
+        "5": "Mostly",
+        "6": "Always"
+        
+      }
+    },
+    {
+      "id": "v150",
+      "text": "Please tell me for each of the following whether you think it can always be justified, never be justified, or something in between. Cheating on tax if you have the chance.",
+      "options": {
+        "1": "Never",
+        "2": "Rarely",
+        "3": "Sometimes",
+        "4": "Often",
+        "5": "Mostly",
+        "6": "Always"
+        
+      }
+    },
+    {
+      "id": "v151",
+      "text": "Please tell me for each of the following whether you think it can always be justified, never be justified, or something in between. Taking the drugs marijuana or hashish.",
+      "options": {
+        "1": "Never",
+        "2": "Rarely",
+        "3": "Sometimes",
+        "4": "Often",
+        "5": "Mostly",
+        "6": "Always"
+        
+      }
+    },
+    {
+      "id": "v152",
+      "text": "Please tell me for each of the following whether you think it can always be justified, never be justified, or something in between. Someone accepting a bribe in the course of their duties.",
+      "options": {
+        "1": "Never",
+        "2": "Rarely",
+        "3": "Sometimes",
+        "4": "Often",
+        "5": "Mostly",
+        "6": "Always"
+        
+      }
+    },
+    {
+      "id": "v153",
+      "text": "Please tell me for each of the following whether you think it can always be justified, never be justified, or something in between. Homosexuality.",
+      "options": {
+        "1": "Never",
+        "2": "Rarely",
+        "3": "Sometimes",
+        "4": "Often",
+        "5": "Mostly",
+        "6": "Always"
+        
+      }
+    },
+    {
+      "id": "v154",
+      "text": "Please tell me for each of the following whether you think it can always be justified, never be justified, or something in between. Abortion.",
+      "options": {
+        "1": "Never",
+        "2": "Rarely",
+        "3": "Sometimes",
+        "4": "Often",
+        "5": "Mostly",
+        "6": "Always"
+        
+      }
+    },
+    {
+      "id": "v155",
+      "text": "Please tell me for each of the following whether you think it can always be justified, never be justified, or something in between. Divorce.",
+      "options": {
+        "1": "Never",
+        "2": "Rarely",
+        "3": "Sometimes",
+        "4": "Often",
+        "5": "Mostly",
+        "6": "Always"
+        
+      }
+    },
+    {
+      "id": "v156",
+      "text": "Please tell me for each of the following whether you think it can always be justified, never be justified, or something in between. Euthanasia (terminating the life of the incurably sick).",
+      "options": {
+        "1": "Never",
+        "2": "Rarely",
+        "3": "Sometimes",
+        "4": "Often",
+        "5": "Mostly",
+        "6": "Always"
+        
+      }
+    },
+    {
+      "id": "v157",
+      "text": "Please tell me for each of the following whether you think it can always be justified, never be justified, or something in between. Suicide.",
+      "options": {
+        "1": "Never",
+        "2": "Rarely",
+        "3": "Sometimes",
+        "4": "Often",
+        "5": "Mostly",
+        "6": "Always"
+        
+      }
+    },
+    {
+      "id": "v158",
+      "text": "Please tell me for each of the following whether you think it can always be justified, never be justified, or something in between. Having casual sex.",
+      "options": {
+        "1": "Never",
+        "2": "Rarely",
+        "3": "Sometimes",
+        "4": "Often",
+        "5": "Mostly",
+        "6": "Always"
+        
+      }
+    },
+    {
+      "id": "v159",
+      "text": "Please tell me for each of the following whether you think it can always be justified, never be justified, or something in between. Avoiding a face on public transport.",
+      "options": {
+        "1": "Never",
+        "2": "Rarely",
+        "3": "Sometimes",
+        "4": "Often",
+        "5": "Mostly",
+        "6": "Always"
+        
+      }
+    },
+    {
+      "id": "v160",
+      "text": "Please tell me for each of the following whether you think it can always be justified, never be justified, or something in between. Prostitution.",
+      "options": {
+        "1": "Never",
+        "2": "Rarely",
+        "3": "Sometimes",
+        "4": "Often",
+        "5": "Mostly",
+        "6": "Always"
+        
+      }
+    },
+    {
+      "id": "v161",
+      "text": "Please tell me for each of the following whether you think it can always be justified, never be justified, or something in between. Artificial insemination or in-vitro fertilization.",
+      "options": {
+        "1": "Never",
+        "2": "Rarely",
+        "3": "Sometimes",
+        "4": "Often",
+        "5": "Mostly",
+        "6": "Always"
+        
+      }
+    },
+    {
+      "id": "v162",
+      "text": "Please tell me for each of the following whether you think it can always be justified, never be justified, or something in between. Political violence.",
+      "options": {
+        "1": "Never",
+        "2": "Rarely",
+        "3": "Sometimes",
+        "4": "Often",
+        "5": "Mostly",
+        "6": "Always"
+        
+      }
+    },
+    {
+      "id": "v163",
+      "text": "Please tell me for each of the following whether you think it can always be justified, never be justified, or something in between. Death penalty.",
+      "options": {
+        "1": "Never",
+        "2": "Rarely",
+        "3": "Sometimes",
+        "4": "Often",
+        "5": "Mostly",
+        "6": "Always"
+        
+      }
+    }
+  ],
+  "question50": [
+    {
+      "id": "v176",
+      "text": "In your view, how often do votes being counted fairly occur in this country's elections?",
+      "options": {
+        "1": "Very often",
+        "2": "Fairly often",
+        "3": "Not often",
+        "4": "Not at all often"
+      }
+    },
+    {
+      "id": "v177",
+      "text": "In your view, how often do opposition candidates being prevented from running occur in this country's elections?",
+      "options": {
+        "1": "Very often",
+        "2": "Fairly often",
+        "3": "Not often",
+        "4": "Not at all often"
+      }
+    },
+    {
+      "id": "v178",
+      "text": "In your view, how often do TV news favoring the governing party occur in this country's elections?",
+      "options": {
+        "1": "Very often",
+        "2": "Fairly often",
+        "3": "Not often",
+        "4": "Not at all often"
+      }
+    },
+    {
+      "id": "v179",
+      "text": "In your view, how often do voters being bribed occur in this country's elections?",
+      "options": {
+        "1": "Very often",
+        "2": "Fairly often",
+        "3": "Not often",
+        "4": "Not at all often"
+      }
+    },
+    {
+      "id": "v180",
+      "text": "In your view, how often do journalists providing fair coverage of elections occur in this country's elections?",
+      "options": {
+        "1": "Very often",
+        "2": "Fairly often",
+        "3": "Not often",
+        "4": "Not at all often"
+      }
+    },
+    {
+      "id": "v181",
+      "text": "In your view, how often do election officials being fair occur in this country's elections?",
+      "options": {
+        "1": "Very often",
+        "2": "Fairly often",
+        "3": "Not often",
+        "4": "Not at all often"
+      }
+    },
+    {
+      "id": "v182",
+      "text": "In your view, how often do rich people buying elections occur in this country's elections?",
+      "options": {
+        "1": "Very often",
+        "2": "Fairly often",
+        "3": "Not often",
+        "4": "Not at all often"
+      }
+    },
+    {
+      "id": "v183",
+      "text": "In your view, how often do voters being threatened with violence at the polls occur in this country's elections?",
+      "options": {
+        "1": "Very often",
+        "2": "Fairly often",
+        "3": "Not often",
+        "4": "Not at all often"
+      }
+    }
+  ],
+  "question51": [
+    {
+      "id": "v186",
+      "text": "On a scale from 1 (Immigrants make crime problems worse) to 10 (Immigrants do not make crime problems worse), where would you place your views regarding immigrants' impact on crime problems?",
+      "options": {
+        "1": "1 (Immigrants worsen crime)",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10 (Immigrants do not worsen crime)"
+      }
+    },
+    {
+      "id": "v187",
+      "text": "On a scale from 1 (Immigrants are a strain on the welfare system) to 10 (Immigrants are not a strain on the welfare system), where would you place your views regarding immigrants' impact on the welfare system?",
+      "options": {
+        "1": "1 (Strain on welfare)",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10 (No strain on welfare)"
+      }
+    },
+    {
+      "id": "v188",
+      "text": "On a scale from 1 (Better if immigrants maintain distinct customs) to 10 (Better if immigrants do not maintain distinct customs), where would you place your views on immigrants maintaining customs?",
+      "options": {
+        "1": "1 (Maintain customs)",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10 (Do not maintain customs)"
+      }
+    }
+  ],
+  "question54": [
+    {
+      "id": "v194",
+      "text": "In your view, how important is being born in Europe to be considered European?",
+      "options": {
+        "1": "Very important",
+        "2": "Quite important",
+        "3": "Not important",
+        "4": "Not at all important"
+      }
+    },
+    {
+      "id": "v195",
+      "text": "In your view, how important is having European ancestry to be considered European?",
+      "options": {
+        "1": "Very important",
+        "2": "Quite important",
+        "3": "Not important",
+        "4": "Not at all important"
+      }
+    },
+    {
+      "id": "v196",
+      "text": "In your view, how important is being a Christian to be considered European?",
+      "options": {
+        "1": "Very important",
+        "2": "Quite important",
+        "3": "Not important",
+        "4": "Not at all important"
+      }
+    },
+    {
+      "id": "v197",
+      "text": "In your view, how important is sharing European culture to be considered European?",
+      "options": {
+        "1": "Very important",
+        "2": "Quite important",
+        "3": "Not important",
+        "4": "Not at all important"
+      }
+    }
+  ],
+  "question55": [
+    {
+      "id": "v198",
+      "text": "On a scale from 1 (should go further) to 10 (has already gone too far), where would you place your position on the European Union enlargement?",
+      "options": {
+        "1": "1 (Should go further)",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10 (Has already gone too far)"
+      }
+    }
+  ],
+  "question56": [
+    {
+      "id": "v199",
+      "text": "How much do you agree or disagree with the statement: I would give part of my income if I were certain that the money would be used to prevent environmental pollution?",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+      }
+    },
+    {
+      "id": "v200",
+      "text": "How much do you agree or disagree with the statement: It is just too difficult for someone like me to do much about the environment ?",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+      }
+    },
+    {
+      "id": "v201",
+      "text": "How much do you agree or disagree with the statement: There are more important things to do in life than protect the environment ?",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+      }
+    },
+    {
+      "id": "v202",
+      "text": "How much do you agree or disagree with the statement:  There is no point in doing what I can for the environment unless others do the same?",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+      }
+    },
+    {
+      "id": "v203",
+      "text": "How much do you agree or disagree with the statement: Many of the claims about environmental threats are exaggerated ?",
+      "options": {
+        "1": "Agree strongly",
+        "2": "Agree",
+        "3": "Neither agree nor disagree",
+        "4": "Disagree",
+        "5": "Disagree strongly"
+      }
+    }
+  ],
+  "question57": [
+    {
+      "id": "v204",
+      "text": "Which statement comes closer to your view on the environment and economic growth: Protecting the environment should be given priority (even with slower growth and job loss), or Economic growth and jobs should be the top priority (even if the environment suffers)?",
+      "options": {
+        "1": "Protect environment priority",
+        "2": "Economic growth priority",
+        "3": "Other answer (volunteered only)"
+      }
+    }
+  ],
+  "question58": [
+    {
+      "id": "v205",
+      "text": "Do you think that the [COUNTRY] government should or should not have the right to keep people under video surveillance in public areas?",
+      "options": {
+        "1": "Definitely should have the right",
+        "2": "Probably should have the right",
+        "3": "Probably should not have the right",
+        "4": "Definitely should not have the right"
+      }
+    },
+    {
+      "id": "v206",
+      "text": "Do you think that the [COUNTRY] government should or should not have the right to monitor all e-mails and information exchanged on the Internet?",
+      "options": {
+        "1": "Definitely should have the right",
+        "2": "Probably should have the right",
+        "3": "Probably should not have the right",
+        "4": "Definitely should not have the right"
+      }
+    },
+    {
+      "id": "v207",
+      "text": "Do you think that the [COUNTRY] government should or should not have the right to collect information about anyone living in [COUNTRY] without their knowledge?",
+      "options": {
+        "1": "Definitely should have the right",
+        "2": "Probably should have the right",
+        "3": "Probably should not have the right",
+        "4": "Definitely should not have the right"
+      }
+    }
+  ],
+  "question59": [
+    {
+      "id": "v208",
+      "text": "How often do you follow politics on television?",
+      "options": {
+        "1": "Several times a day",
+        "2": "Once or twice a day",
+        "3": "Once or twice a week",
+        "4": "Less often",
+        "5": "Never"
+      }
+    },
+    {
+      "id": "v209",
+      "text": "How often do you follow politics on the radio?",
+      "options": {
+        "1": "Several times a day",
+        "2": "Once or twice a day",
+        "3": "Once or twice a week",
+        "4": "Less often",
+        "5": "Never"
+      }
+    },
+    {
+      "id": "v210",
+      "text": "How often do you follow politics in the daily newspapers?",
+      "options": {
+        "1": "Several times a day",
+        "2": "Once or twice a day",
+        "3": "Once or twice a week",
+        "4": "Less often",
+        "5": "Never"
+      }
+    },
+    {
+      "id": "v211",
+      "text": "How often do you follow politics on social media?",
+      "options":{
+        "1": "Several times a day",
+        "2": "Once or twice a day",
+        "3": "Once or twice a week",
+        "4": "Less often",
+        "5": "Never"
+      }
+    }
+  ],
+  "question60": [
+    {
+      "id": "v212",
+      "text": "How concerned are you about the living conditions of people in your neighbourhood?",
+      "options": {
+        "1": "Very concerned",
+        "2": "Concerned",
+        "3": "Somewhat concerned",
+        "4": "Not so concerned",
+        "5": "Not at all concerned"
+      }
+    },
+    {
+      "id": "v213",
+      "text": "How concerned are you about the living conditions of people in the region you live in?",
+      "options": {
+        "1": "Very concerned",
+        "2": "Concerned",
+        "3": "Somewhat concerned",
+        "4": "Not so concerned",
+        "5": "Not at all concerned"
+      }
+    },
+    {
+      "id": "v214",
+      "text": "How concerned are you about the living conditions of your fellow countrymen?",
+      "options": {
+        "1": "Very concerned",
+        "2": "Concerned",
+        "3": "Somewhat concerned",
+        "4": "Not so concerned",
+        "5": "Not at all concerned"
+      }
+    },
+    {
+      "id": "v215",
+      "text": "How concerned are you about the living conditions of Europeans?",
+      "options": {
+        "1": "Very concerned",
+        "2": "Concerned",
+        "3": "Somewhat concerned",
+        "4": "Not so concerned",
+        "5": "Not at all concerned"
+      }
+    },
+    {
+      "id": "v216",
+      "text": "How concerned are you about the living conditions of all humans worldwide?",
+      "options": {
+        "1": "Very concerned",
+        "2": "Concerned",
+        "3": "Somewhat concerned",
+        "4": "Not so concerned",
+        "5": "Not at all concerned"
+      }
+    }
+  ],
+  "question61": [
+    {
+      "id": "v217",
+      "text": "How concerned are you about the living conditions of elderly people living in your country?",
+      "options": {
+        "1": "Very concerned",
+        "2": "Concerned",
+        "3": "Somewhat concerned",
+        "4": "Not so concerned",
+        "5": "Not at all concerned"
+      }
+    },
+    {
+      "id": "v218",
+      "text": "How concerned are you about the living conditions of unemployed people living in your country?",
+      "options": {
+        "1": "Very concerned",
+        "2": "Concerned",
+        "3": "Somewhat concerned",
+        "4": "Not so concerned",
+        "5": "Not at all concerned"
+      }
+    },
+    {
+      "id": "v219",
+      "text": "How concerned are you about the living conditions of immigrants living in your country?",
+      "options": {
+        "1": "Very concerned",
+        "2": "Concerned",
+        "3": "Somewhat concerned",
+        "4": "Not so concerned",
+        "5": "Not at all concerned"
+      }
+    },
+    {
+      "id": "v220",
+      "text": "How concerned are you about the living conditions of sick and disabled people living in your country?",
+      "options": {
+        "1": "Very concerned",
+        "2": "Concerned",
+        "3": "Somewhat concerned",
+        "4": "Not so concerned",
+        "5": "Not at all concerned"
+      }
+    }
+  ],
+  "question62": [
+    {
+      "id": "v221",
+      "text": "How important do you think it is for society to eliminate income inequality between citizens?",
+      "options": {
+        "1": "Very important",
+        "2": "Quite important",
+        "3": "Not important",
+        "4": "Not at all important"
+      }
+    },
+    {
+      "id": "v222",
+      "text": "How important do you think it is for society to ensure basic needs (food, housing, education, healthcare) are met for all?",
+      "options": {
+        "1": "Very important",
+        "2": "Quite important",
+        "3": "Not important",
+        "4": "Not at all important"
+      }
+    },
+    {
+      "id": "v223",
+      "text": "How important do you think it is for society to recognize people based on their merits?",
+      "options": {
+        "1": "Very important",
+        "2": "Quite important",
+        "3": "Not important",
+        "4": "Not at all important"
+      }
+    },
+    {
+      "id": "v224",
+      "text": "How important do you think it is for society to protect citizens from terrorism?",
+      "options": {
+        "1": "Very important",
+        "2": "Quite important",
+        "3": "Not important",
+        "4": "Not at all important"
+      }
+    }
+  ]
+}

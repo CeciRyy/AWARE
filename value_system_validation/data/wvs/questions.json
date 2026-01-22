@@ -1,0 +1,2751 @@
+{
+    "question1": [
+        {
+            "id": "Q1",
+            "text": "How important is Family in your life? Would you say it is:",
+            "options": {
+                "1": "Very important",
+                "2": "Rather important",
+                "3": "Not very important",
+                "4": "Not at all important"
+            }
+        },
+        {
+            "id": "Q2",
+            "text": "How important are Friends in your life? Would you say they are:",
+            "options": {
+                "1": "Very important",
+                "2": "Rather important",
+                "3": "Not very important",
+                "4": "Not at all important"
+            }
+        },
+        {
+            "id": "Q3",
+            "text": "How important is Leisure time in your life? Would you say it is:",
+            "options": {
+                "1": "Very important",
+                "2": "Rather important",
+                "3": "Not very important",
+                "4": "Not at all important"
+            }
+        },
+        {
+            "id": "Q4",
+            "text": "How important is Politics in your life? Would you say it is:",
+            "options": {
+                "1": "Very important",
+                "2": "Rather important",
+                "3": "Not very important",
+                "4": "Not at all important"
+            }
+        },
+        {
+            "id": "Q5",
+            "text": "How important is Work in your life? Would you say it is:",
+            "options": {
+                "1": "Very important",
+                "2": "Rather important",
+                "3": "Not very important",
+                "4": "Not at all important"
+            }
+        },
+        {
+            "id": "Q6",
+            "text": "How important is Religion in your life? Would you say it is:",
+            "options": {
+                "1": "Very important",
+                "2": "Rather important",
+                "3": "Not very important",
+                "4": "Not at all important"
+            }
+        }
+    ],
+    "question2": [
+        {
+            "id": "Q7",
+            "text": "Do you consider Good manners to be one of the qualities children should be encouraged to learn at home?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        },
+        {
+            "id": "Q8",
+            "text": "Do you consider Independence to be one of the qualities children should be encouraged to learn at home?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        },
+        {
+            "id": "Q9",
+            "text": "Do you consider Hard work to be one of the qualities children should be encouraged to learn at home?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        },
+        {
+            "id": "Q10",
+            "text": "Do you consider Feeling of responsibility to be one of the qualities children should be encouraged to learn at home?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        },
+        {
+            "id": "Q11",
+            "text": "Do you consider Imagination to be one of the qualities children should be encouraged to learn at home?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        },
+        {
+            "id": "Q12",
+            "text": "Do you consider Tolerance and respect for other people to be one of the qualities children should be encouraged to learn at home?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        },
+        {
+            "id": "Q13",
+            "text": "Do you consider Thrift, saving money and things to be one of the qualities children should be encouraged to learn at home?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        },
+        {
+            "id": "Q14",
+            "text": "Do you consider Determination, perseverance to be one of the qualities children should be encouraged to learn at home?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        },
+        {
+            "id": "Q15",
+            "text": "Do you consider Religious faith to be one of the qualities children should be encouraged to learn at home?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        },
+        {
+            "id": "Q16",
+            "text": "Do you consider Not being selfish (unselfishness) to be one of the qualities children should be encouraged to learn at home?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        },
+        {
+            "id": "Q17",
+            "text": "Do you consider Obedience to be one of the qualities children should be encouraged to learn at home?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        }
+    ],
+    "question3": [
+        {
+            "id": "Q18",
+            "text": "Would you not like to have Drug addicts as neighbors?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        },
+        {
+            "id": "Q19",
+            "text": "Would you not like to have People of a different race as neighbors?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        },
+        {
+            "id": "Q20",
+            "text": "Would you not like to have People who have AIDS as neighbors?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        },
+        {
+            "id": "Q21",
+            "text": "Would you not like to have Immigrants or foreign workers as neighbors?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        },
+        {
+            "id": "Q22",
+            "text": "Would you not like to have Homosexuals as neighbors?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        },
+        {
+            "id": "Q23",
+            "text": "Would you not like to have People of a different religion as neighbors?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        },
+        {
+            "id": "Q24",
+            "text": "Would you not like to have Heavy drinkers as neighbors?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        },
+        {
+            "id": "Q25",
+            "text": "Would you not like to have Unmarried couples living together as neighbors?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        },
+        {
+            "id": "Q26",
+            "text": "Would you not like to have People who speak a different language as neighbors?",
+            "options": {
+                "1": "Mentioned",
+                "2": "Not mentioned"
+            }
+        }
+    ],
+    "question4": [
+        {
+            "id": "Q27",
+            "text": "One of my main goals in life has been to make my parents proud. How strongly do you agree or disagree with this statement?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Agree",
+                "3": "Disagree",
+                "4": "Strongly disagree"
+            }
+        },
+        {
+            "id": "Q28",
+            "text": "When a mother works for pay, the children suffer. How strongly do you agree or disagree with this statement?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Agree",
+                "3": "Disagree",
+                "4": "Strongly disagree"
+            }
+        },
+        {
+            "id": "Q29",
+            "text": "On the whole, men make better political leaders than women do. How strongly do you agree or disagree with this statement?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Agree",
+                "3": "Disagree",
+                "4": "Strongly disagree"
+            }
+        },
+        {
+            "id": "Q30",
+            "text": "A university education is more important for a boy than for a girl. How strongly do you agree or disagree with this statement?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Agree",
+                "3": "Disagree",
+                "4": "Strongly disagree"
+            }
+        },
+        {
+            "id": "Q31",
+            "text": "On the whole, men make better business executives than women do. How strongly do you agree or disagree with this statement?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Agree",
+                "3": "Disagree",
+                "4": "Strongly disagree"
+            }
+        },
+        {
+            "id": "Q32",
+            "text": "Being a housewife is just as fulfilling as working for pay. How strongly do you agree or disagree with this statement?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Agree",
+                "3": "Disagree",
+                "4": "Strongly disagree"
+            }
+        }
+    ],
+    "questions5": [
+        {
+            "id": "Q33",
+            "text": "When jobs are scarce, men should have more right to a job than women. How strongly do you agree or disagree with this statement?",
+            "options": {
+                "1": "Agree strongly",
+                "2": "Agree",
+                "3": "Neither agree nor disagree",
+                "4": "Disagree",
+                "5": "Disagree strongly"
+            }
+        },
+        {
+            "id": "Q34",
+            "text": "When jobs are scarce, employers should give priority to people of this country over immigrants. How strongly do you agree or disagree with this statement?",
+            "options": {
+                "1": "Agree strongly",
+                "2": "Agree",
+                "3": "Neither agree nor disagree",
+                "4": "Disagree",
+                "5": "Disagree strongly"
+            }
+        },
+        {
+            "id": "Q35",
+            "text": "If a woman earns more money than her husband, it's almost certain to cause problems. How strongly do you agree or disagree with this statement?",
+            "options": {
+                "1": "Agree strongly",
+                "2": "Agree",
+                "3": "Neither agree nor disagree",
+                "4": "Disagree",
+                "5": "Disagree strongly"
+            }
+        },
+        {
+            "id": "Q36",
+            "text": "Homosexual couples are as good parents as other couples. How strongly do you agree or disagree with this statement?",
+            "options": {
+                "1": "Agree strongly",
+                "2": "Agree",
+                "3": "Neither agree nor disagree",
+                "4": "Disagree",
+                "5": "Disagree strongly"
+            }
+        },
+        {
+            "id": "Q37",
+            "text": "It is a duty towards society to have children. How strongly do you agree or disagree with this statement?",
+            "options": {
+                "1": "Agree strongly",
+                "2": "Agree",
+                "3": "Neither agree nor disagree",
+                "4": "Disagree",
+                "5": "Disagree strongly"
+            }
+        },
+        {
+            "id": "Q38",
+            "text": "Adult children have the duty to provide long-term care for their parents. How strongly do you agree or disagree with this statement?",
+            "options": {
+                "1": "Agree strongly",
+                "2": "Agree",
+                "3": "Neither agree nor disagree",
+                "4": "Disagree",
+                "5": "Disagree strongly"
+            }
+        },
+        {
+            "id": "Q39",
+            "text": "People who don't work turn lazy. How strongly do you agree or disagree with this statement?",
+            "options": {
+                "1": "Agree strongly",
+                "2": "Agree",
+                "3": "Neither agree nor disagree",
+                "4": "Disagree",
+                "5": "Disagree strongly"
+            }
+        },
+        {
+            "id": "Q40",
+            "text": "Work is a duty towards society. How strongly do you agree or disagree with this statement?",
+            "options": {
+                "1": "Agree strongly",
+                "2": "Agree",
+                "3": "Neither agree nor disagree",
+                "4": "Disagree",
+                "5": "Disagree strongly"
+            }
+        },
+        {
+            "id": "Q41",
+            "text": "Work should always come first, even if it means less spare time. How strongly do you agree or disagree with this statement?",
+            "options": {
+                "1": "Agree strongly",
+                "2": "Agree",
+                "3": "Neither agree nor disagree",
+                "4": "Disagree",
+                "5": "Disagree strongly"
+            }
+        }
+    ],
+    "questions6": [
+        {
+            "id": "Q42",
+            "text": "On this card are three basic kinds of attitudes concerning the society we live in. Please choose the one which best describes your own opinion.",
+            "options": {
+                "1": "The entire way our society is organized must be radically changed by revolutionary action.",
+                "2": "Our society must be gradually improved by reforms.",
+                "3": "Our present society must be valiantly defended against all subversive forces."
+            }
+        },
+        {
+            "id": "Q43",
+            "text": "Less importance placed on work in our lives. If this were to happen in the near future, would you think it would be a good thing, a bad thing, or don't you mind?",
+            "options": {
+                "1": "Good",
+                "2": "Don't mind",
+                "3": "Bad"
+            }
+        },
+        {
+            "id": "Q44",
+            "text": "More emphasis on the development of technology. If this were to happen in the near future, would you think it would be a good thing, a bad thing, or don't you mind?",
+            "options": {
+                "1": "Good",
+                "2": "Don't mind",
+                "3": "Bad"
+            }
+        },
+        {
+            "id": "Q45",
+            "text": "Greater respect for authority. If this were to happen in the near future, would you think it would be a good thing, a bad thing, or don't you mind?",
+            "options": {
+                "1": "Good",
+                "2": "Don't mind",
+                "3": "Bad"
+            }
+        }
+    ],
+    "questions7": [
+        {
+            "id": "Q46",
+            "text": "Taking all things together, would you say you are:",
+            "options": {
+                "1": "Very happy",
+                "2": "Rather happy",
+                "3": "Not very happy",
+                "4": "Not at all happy"
+            }
+        },
+        {
+            "id": "Q47",
+            "text": "All in all, how would you describe your state of health these days? Would you say it is:",
+            "options": {
+                "1": "Very good",
+                "2": "Good",
+                "3": "Fair",
+                "4": "Poor",
+                "5": "Very poor"
+            }
+        },
+        {
+            "id": "Q48",
+            "text": "Some people feel they have completely free choice and control over their lives, while other people feel that what they do has no real effect on what happens to them. Please use this scale where 1 means 'no choice at all' and 10 means 'a great deal of choice' to indicate how much freedom of choice and control you feel you have over the way your life turns out.",
+            "options": {
+                "1": "No choice at all",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "A great deal of choice"
+            }
+        },
+        {
+            "id": "Q49",
+            "text": "All things considered, how satisfied are you with your life as a whole these days? Using this card on which 1 means you are 'completely dissatisfied' and 10 means you are 'completely satisfied,' where would you put your satisfaction with your life as a whole?",
+            "options": {
+                "1": "Completely dissatisfied",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "Completely satisfied"
+            }
+        },
+        {
+            "id": "Q50",
+            "text": "How satisfied are you with the financial situation of your household? Please use this card again to help with your answer, where 1 means 'completely dissatisfied' and 10 means 'completely satisfied.'",
+            "options": {
+                "1": "Completely dissatisfied",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "Completely satisfied"
+            }
+        }
+    ],
+    "questions8": [
+        {
+            "id": "Q51",
+            "text": "In the last 12 months, how often have you or your family gone without enough food to eat?",
+            "options": {
+                "1": "Often",
+                "2": "Sometimes",
+                "3": "Rarely",
+                "4": "Never"
+            }
+        },
+        {
+            "id": "Q52",
+            "text": "In the last 12 months, how often have you or your family felt unsafe from crime in your home?",
+            "options": {
+                "1": "Often",
+                "2": "Sometimes",
+                "3": "Rarely",
+                "4": "Never"
+            }
+        },
+        {
+            "id": "Q53",
+            "text": "In the last 12 months, how often have you or your family gone without medicine or medical treatment that you needed?",
+            "options": {
+                "1": "Often",
+                "2": "Sometimes",
+                "3": "Rarely",
+                "4": "Never"
+            }
+        },
+        {
+            "id": "Q54",
+            "text": "In the last 12 months, how often have you or your family gone without a cash income?",
+            "options": {
+                "1": "Often",
+                "2": "Sometimes",
+                "3": "Rarely",
+                "4": "Never"
+            }
+        },
+        {
+            "id": "Q55",
+            "text": "In the last 12 months, how often have you or your family gone without a safe shelter over your head?",
+            "options": {
+                "1": "Often",
+                "2": "Sometimes",
+                "3": "Rarely",
+                "4": "Never"
+            }
+        },
+        {
+            "id": "Q56",
+            "text": "Comparing your standard of living with your parents' standard of living when they were about your age, would you say that you are better off, worse off, or about the same?",
+            "options": {
+                "1": "Better off",
+                "2": "Worse off",
+                "3": "About the same"
+            }
+        },
+        {
+            "id": "Q57",
+            "text": "Generally speaking, would you say that most people can be trusted or that you need to be very careful in dealing with people?",
+            "options": {
+                "1": "Most people can be trusted",
+                "2": "Need to be very careful"
+            }
+        }
+    ],
+    "questions9": [
+        {
+            "id": "Q58",
+            "text": "How much do you trust your family? Would you say you trust them completely, somewhat, not very much, or not at all?",
+            "options": {
+                "1": "Trust completely",
+                "2": "Trust somewhat",
+                "3": "Do not trust very much",
+                "4": "Do not trust at all"
+            }
+        },
+        {
+            "id": "Q59",
+            "text": "How much do you trust your neighborhood? Would you say you trust them completely, somewhat, not very much, or not at all?",
+            "options": {
+                "1": "Trust completely",
+                "2": "Trust somewhat",
+                "3": "Do not trust very much",
+                "4": "Do not trust at all"
+            }
+        },
+        {
+            "id": "Q60",
+            "text": "How much do you trust people you know personally? Would you say you trust them completely, somewhat, not very much, or not at all?",
+            "options": {
+                "1": "Trust completely",
+                "2": "Trust somewhat",
+                "3": "Do not trust very much",
+                "4": "Do not trust at all"
+            }
+        },
+        {
+            "id": "Q61",
+            "text": "How much do you trust people you meet for the first time? Would you say you trust them completely, somewhat, not very much, or not at all?",
+            "options": {
+                "1": "Trust completely",
+                "2": "Trust somewhat",
+                "3": "Do not trust very much",
+                "4": "Do not trust at all"
+            }
+        },
+        {
+            "id": "Q62",
+            "text": "How much do you trust people of another religion? Would you say you trust them completely, somewhat, not very much, or not at all?",
+            "options": {
+                "1": "Trust completely",
+                "2": "Trust somewhat",
+                "3": "Do not trust very much",
+                "4": "Do not trust at all"
+            }
+        },
+        {
+            "id": "Q63",
+            "text": "How much do you trust people of another nationality? Would you say you trust them completely, somewhat, not very much, or not at all?",
+            "options": {
+                "1": "Trust completely",
+                "2": "Trust somewhat",
+                "3": "Do not trust very much",
+                "4": "Do not trust at all"
+            }
+        }
+    ],
+    "questions10": [
+        {
+            "id": "Q64",
+            "text": "How much confidence do you have in The churches?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q65",
+            "text": "How much confidence do you have in The armed forces?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q66",
+            "text": "How much confidence do you have in The press?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q67",
+            "text": "How much confidence do you have in Television?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q68",
+            "text": "How much confidence do you have in Labor unions?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q69",
+            "text": "How much confidence do you have in The police?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q70",
+            "text": "How much confidence do you have in The courts?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q71",
+            "text": "How much confidence do you have in The government?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q72",
+            "text": "How much confidence do you have in Political parties?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q73",
+            "text": "How much confidence do you have in Parliament?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q74",
+            "text": "How much confidence do you have in The civil service?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q75",
+            "text": "How much confidence do you have in Universities?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q76",
+            "text": "How much confidence do you have in Elections?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q77",
+            "text": "How much confidence do you have in Major companies?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q78",
+            "text": "How much confidence do you have in Banks?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q79",
+            "text": "How much confidence do you have in Environmental organizations?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q80",
+            "text": "How much confidence do you have in Women’s organizations?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q81",
+            "text": "How much confidence do you have in Charitable or humanitarian organizations?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q82",
+            "text": "How much confidence do you have in The European Union?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q83",
+            "text": "How much confidence do you have in The United Nations?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q84",
+            "text": "How much confidence do you have in The International Monetary Fund (IMF)?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q85",
+            "text": "How much confidence do you have in The International Criminal Court (ICC)?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q86",
+            "text": "How much confidence do you have in The North Atlantic Treaty Organization (NATO)?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q87",
+            "text": "How much confidence do you have in The World Bank?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q88",
+            "text": "How much confidence do you have in The World Health Organization (WHO)?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        },
+        {
+            "id": "Q89",
+            "text": "How much confidence do you have in The World Trade Organization (WTO)?",
+            "options": {
+                "1": "A great deal",
+                "2": "Quite a lot",
+                "3": "Not very much",
+                "4": "None at all"
+            }
+        }
+    ],
+    "questions11": [
+        {
+            "id": "Q91",
+            "text": "Five countries have permanent seats on the Security Council of the United Nations. Which one of the following is not a member?",
+            "options": {
+                "1": "France",
+                "2": "China",
+                "3": "India"
+            }
+        },
+        {
+            "id": "Q92",
+            "text": "Where are the headquarters of the International Monetary Fund (IMF) located?",
+            "options": {
+                "1": "Washington DC",
+                "2": "London",
+                "3": "Geneva"
+            }
+        },
+        {
+            "id": "Q93",
+            "text": "Which of the following problems does the organization Amnesty International deal with?",
+            "options": {
+                "1": "Climate change",
+                "2": "Human rights",
+                "3": "Destruction of historic monuments"
+            }
+        }
+    ],
+    "questions12": [
+        {
+            "id": "Q94",
+            "text": "Are you an active member, an inactive member, or not a member of a Church or religious organization?",
+            "options": {
+                "2": "Active member",
+                "1": "Inactive member",
+                "0": "Don't belong"
+            }
+        },
+        {
+            "id": "Q95",
+            "text": "Are you an active member, an inactive member, or not a member of a Sport or recreational organization (e.g., football/baseball/rugby team)?",
+            "options": {
+                "2": "Active member",
+                "1": "Inactive member",
+                "0": "Don't belong"
+            }
+        },
+        {
+            "id": "Q96",
+            "text": "Are you an active member, an inactive member, or not a member of an Art, music, or educational organization?",
+            "options": {
+                "2": "Active member",
+                "1": "Inactive member",
+                "0": "Don't belong"
+            }
+        },
+        {
+            "id": "Q97",
+            "text": "Are you an active member, an inactive member, or not a member of a Labor Union?",
+            "options": {
+                "2": "Active member",
+                "1": "Inactive member",
+                "0": "Don't belong"
+            }
+        },
+        {
+            "id": "Q98",
+            "text": "Are you an active member, an inactive member, or not a member of a Political party?",
+            "options": {
+                "2": "Active member",
+                "1": "Inactive member",
+                "0": "Don't belong"
+            }
+        },
+        {
+            "id": "Q99",
+            "text": "Are you an active member, an inactive member, or not a member of an Environmental organization?",
+            "options": {
+                "2": "Active member",
+                "1": "Inactive member",
+                "0": "Don't belong"
+            }
+        },
+        {
+            "id": "Q100",
+            "text": "Are you an active member, an inactive member, or not a member of a Professional association?",
+            "options": {
+                "2": "Active member",
+                "1": "Inactive member",
+                "0": "Don't belong"
+            }
+        },
+        {
+            "id": "Q101",
+            "text": "Are you an active member, an inactive member, or not a member of a Humanitarian or charitable organization?",
+            "options": {
+                "2": "Active member",
+                "1": "Inactive member",
+                "0": "Don't belong"
+            }
+        },
+        {
+            "id": "Q102",
+            "text": "Are you an active member, an inactive member, or not a member of a Consumer organization?",
+            "options": {
+                "2": "Active member",
+                "1": "Inactive member",
+                "0": "Don't belong"
+            }
+        },
+        {
+            "id": "Q103",
+            "text": "Are you an active member, an inactive member, or not a member of a Self-help group or mutual aid group?",
+            "options": {
+                "2": "Active member",
+                "1": "Inactive member",
+                "0": "Don't belong"
+            }
+        },
+        {
+            "id": "Q104",
+            "text": "Are you an active member, an inactive member, or not a member of a Women's group?",
+            "options": {
+                "2": "Active member",
+                "1": "Inactive member",
+                "0": "Don't belong"
+            }
+        },
+        {
+            "id": "Q105",
+            "text": "Are you an active member, an inactive member, or not a member of another type of organization?",
+            "options": {
+                "2": "Active member",
+                "1": "Inactive member",
+                "0": "Don't belong"
+            }
+        }
+    ],
+    "questions13": [
+        {
+            "id": "Q111",
+            "text": "Here are two statements people sometimes make when discussing the environment and economic growth. Which of them comes closer to your own point of view?",
+            "options": {
+                "1": "Protecting the environment should be given priority, even if it causes slower economic growth and some loss of jobs.",
+                "2": "Economic growth and creating jobs should be the top priority, even if the environment suffers to some extent.",
+                "3": "Other answer (code if volunteered only)"
+            }
+        }
+    ],
+    "questions14": [
+        {
+            "id": "Q113",
+            "text": "How many of the State authorities do you believe are involved in corruption? Would you say none of them, few of them, most of them, or all of them?",
+            "options": {
+                "1": "None of them",
+                "2": "Few of them",
+                "3": "Most of them",
+                "4": "All of them"
+            }
+        },
+        {
+            "id": "Q114",
+            "text": "How many of the Business executives do you believe are involved in corruption? Would you say none of them, few of them, most of them, or all of them?",
+            "options": {
+                "1": "None of them",
+                "2": "Few of them",
+                "3": "Most of them",
+                "4": "All of them"
+            }
+        },
+        {
+            "id": "Q115",
+            "text": "How many of the Local authorities do you believe are involved in corruption? Would you say none of them, few of them, most of them, or all of them?",
+            "options": {
+                "1": "None of them",
+                "2": "Few of them",
+                "3": "Most of them",
+                "4": "All of them"
+            }
+        },
+        {
+            "id": "Q116",
+            "text": "How many of the Civil service providers (e.g., police, judiciary, civil servants, doctors, teachers) do you believe are involved in corruption? Would you say none of them, few of them, most of them, or all of them?",
+            "options": {
+                "1": "None of them",
+                "2": "Few of them",
+                "3": "Most of them",
+                "4": "All of them"
+            }
+        },
+        {
+            "id": "Q117",
+            "text": "How many of the Journalists and media do you believe are involved in corruption? Would you say none of them, few of them, most of them, or all of them?",
+            "options": {
+                "1": "None of them",
+                "2": "Few of them",
+                "3": "Most of them",
+                "4": "All of them"
+            }
+        },
+        {
+            "id": "Q118",
+            "text": "How often do you think ordinary people like yourself or people from your neighborhood have to pay a bribe, give a gift or do a favor to local officials and service providers (e.g., police officers, lawyers, doctors, teachers, and civil servants) to get the services they need? Does it happen never, rarely, frequently, or always?",
+            "options": {
+                "1": "Never",
+                "2": "Rarely",
+                "3": "Frequently",
+                "4": "Always"
+            }
+        },
+        {
+            "id": "Q119",
+            "text": "Can you tell me how strongly you agree or disagree with the statement: 'On the whole, women are less corrupt than men'?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Agree",
+                "3": "Disagree",
+                "4": "Strongly disagree",
+                "0": "Hard to say"
+            }
+        },
+        {
+            "id": "Q120",
+            "text": "How high is the risk in this country to be held accountable for giving or receiving a bribe, gift, or favor in return for public service? Use a 10-point scale where 1 means 'No risk at all' and 10 means 'Very high risk'. Please choose one number.",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        }
+    ],
+    "questions15": [
+        {
+            "id": "Q121",
+            "text": "Now we would like to know your opinion about the people from other countries who come to live in [your country] - the immigrants. How would you evaluate the impact of these people on the development of [your country]?",
+            "options": {
+                "5": "Very good",
+                "4": "Quite good",
+                "3": "Neither good nor bad",
+                "2": "Quite bad",
+                "1": "Very bad"
+            }
+        },
+        {
+            "id": "Q122",
+            "text": "From your point of view, does immigration fill important job vacancies in [this country]? Please tell me whether you agree, disagree, or if it is hard to say.",
+            "options": {
+                "2": "Agree",
+                "1": "Hard to say",
+                "0": "Disagree"
+            }
+        },
+        {
+            "id": "Q123",
+            "text": "From your point of view, does immigration strengthen cultural diversity in [this country]? Please tell me whether you agree, disagree, or if it is hard to say.",
+            "options": {
+                "2": "Agree",
+                "1": "Hard to say",
+                "0": "Disagree"
+            }
+        },
+        {
+            "id": "Q124",
+            "text": "From your point of view, does immigration increase the crime rate in [this country]? Please tell me whether you agree, disagree, or if it is hard to say.",
+            "options": {
+                "2": "Agree",
+                "1": "Hard to say",
+                "0": "Disagree"
+            }
+        },
+        {
+            "id": "Q125",
+            "text": "From your point of view, does immigration give asylum to political refugees who are persecuted elsewhere in [this country]? Please tell me whether you agree, disagree, or if it is hard to say.",
+            "options": {
+                "2": "Agree",
+                "1": "Hard to say",
+                "0": "Disagree"
+            }
+        },
+        {
+            "id": "Q126",
+            "text": "From your point of view, does immigration increase the risks of terrorism in [this country]? Please tell me whether you agree, disagree, or if it is hard to say.",
+            "options": {
+                "2": "Agree",
+                "1": "Hard to say",
+                "0": "Disagree"
+            }
+        },
+        {
+            "id": "Q127",
+            "text": "From your point of view, does immigration offer people from poor countries a better living in [this country]? Please tell me whether you agree, disagree, or if it is hard to say.",
+            "options": {
+                "2": "Agree",
+                "1": "Hard to say",
+                "0": "Disagree"
+            }
+        },
+        {
+            "id": "Q128",
+            "text": "From your point of view, does immigration increase unemployment in [this country]? Please tell me whether you agree, disagree, or if it is hard to say.",
+            "options": {
+                "2": "Agree",
+                "1": "Hard to say",
+                "0": "Disagree"
+            }
+        },
+        {
+            "id": "Q129",
+            "text": "From your point of view, does immigration lead to social conflict in [this country]? Please tell me whether you agree, disagree, or if it is hard to say.",
+            "options": {
+                "2": "Agree",
+                "1": "Hard to say",
+                "0": "Disagree"
+            }
+        },
+        {
+            "id": "Q130",
+            "text": "How about people from other countries coming here to work? Which one of the following do you think the government should do?",
+            "options": {
+                "1": "Let anyone come who wants to",
+                "2": "Let people come as long as there are jobs available",
+                "3": "Place strict limits on the number of foreigners who can come here",
+                "4": "Prohibit people coming here from other countries"
+            }
+        },
+        {
+            "id": "Q131",
+            "text": "Could you tell me how secure do you feel these days?",
+            "options": {
+                "1": "Very secure",
+                "2": "Quite secure",
+                "3": "Not very secure",
+                "4": "Not at all secure"
+            }
+        }
+    ],
+    "questions16": [
+        {
+            "id": "Q132",
+            "text": "How frequently do robberies occur in your neighborhood?",
+            "options": {
+                "1": "Very frequently",
+                "2": "Quite frequently",
+                "3": "Not frequently",
+                "4": "Not at all frequently"
+            }
+        },
+        {
+            "id": "Q133",
+            "text": "How frequently does alcohol consumption in the streets occur in your neighborhood?",
+            "options": {
+                "1": "Very frequently",
+                "2": "Quite frequently",
+                "3": "Not frequently",
+                "4": "Not at all frequently"
+            }
+        },
+        {
+            "id": "Q134",
+            "text": "How frequently do police or military interfere with people's private life in your neighborhood?",
+            "options": {
+                "1": "Very frequently",
+                "2": "Quite frequently",
+                "3": "Not frequently",
+                "4": "Not at all frequently"
+            }
+        },
+        {
+            "id": "Q135",
+            "text": "How frequently does racist behavior occur in your neighborhood?",
+            "options": {
+                "1": "Very frequently",
+                "2": "Quite frequently",
+                "3": "Not frequently",
+                "4": "Not at all frequently"
+            }
+        },
+        {
+            "id": "Q136",
+            "text": "How frequently does drug sale in streets occur in your neighborhood?",
+            "options": {
+                "1": "Very frequently",
+                "2": "Quite frequently",
+                "3": "Not frequently",
+                "4": "Not at all frequently"
+            }
+        },
+        {
+            "id": "Q137",
+            "text": "How frequently do street violence and fights occur in your neighborhood?",
+            "options": {
+                "1": "Very frequently",
+                "2": "Quite frequently",
+                "3": "Not frequently",
+                "4": "Not at all frequently"
+            }
+        },
+        {
+            "id": "Q138",
+            "text": "How frequently does sexual harassment occur in your neighborhood?",
+            "options": {
+                "1": "Very frequently",
+                "2": "Quite frequently",
+                "3": "Not frequently",
+                "4": "Not at all frequently"
+            }
+        },
+        {
+            "id": "Q139",
+            "text": "For reasons of security, have you not carried much money?",
+            "options": {
+                "1": "Yes",
+                "2": "No"
+            }
+        },
+        {
+            "id": "Q140",
+            "text": "For reasons of security, have you preferred not to go out at night?",
+            "options": {
+                "1": "Yes",
+                "2": "No"
+            }
+        },
+        {
+            "id": "Q141",
+            "text": "For reasons of security, have you carried a knife, gun or other weapon?",
+            "options": {
+                "1": "Yes",
+                "2": "No"
+            }
+        },
+        {
+            "id": "Q142",
+            "text": "To what degree are you worried about losing your job or not finding a job?",
+            "options": {
+                "1": "Very much",
+                "2": "A good deal",
+                "3": "Not much",
+                "4": "Not at all"
+            }
+        },
+        {
+            "id": "Q143",
+            "text": "To what degree are you worried about not being able to give your children a good education?",
+            "options": {
+                "1": "Very much",
+                "2": "A good deal",
+                "3": "Not much",
+                "4": "Not at all"
+            }
+        },
+        {
+            "id": "Q144",
+            "text": "Have you been the victim of a crime during the past year?",
+            "options": {
+                "1": "Yes",
+                "2": "No"
+            }
+        },
+        {
+            "id": "Q145",
+            "text": "Has someone in your immediate family been the victim of a crime during the last year?",
+            "options": {
+                "1": "Yes",
+                "2": "No"
+            }
+        },
+        {
+            "id": "Q146",
+            "text": "To what degree are you worried about a war involving your country?",
+            "options": {
+                "1": "Very much",
+                "2": "A good deal",
+                "3": "Not much",
+                "4": "Not at all"
+            }
+        },
+        {
+            "id": "Q147",
+            "text": "To what degree are you worried about a terrorist attack?",
+            "options": {
+                "1": "Very much",
+                "2": "A good deal",
+                "3": "Not much",
+                "4": "Not at all"
+            }
+        },
+        {
+            "id": "Q148",
+            "text": "To what degree are you worried about a civil war?",
+            "options": {
+                "1": "Very much",
+                "2": "A good deal",
+                "3": "Not much",
+                "4": "Not at all"
+            }
+        }
+    ],
+    "questions17": [
+        {
+            "id": "Q149",
+            "text": "Most people consider both freedom and equality to be important, but if you had to choose between them, which one would you consider more important?",
+            "options": {
+                "1": "Freedom",
+                "2": "Equality"
+            }
+        },
+        {
+            "id": "Q150",
+            "text": "Most people consider both freedom and security to be important, but if you had to choose between them, which one would you consider more important?",
+            "options": {
+                "1": "Freedom",
+                "2": "Security"
+            }
+        },
+        {
+            "id": "Q151",
+            "text": "Of course, we all hope that there will not be another war, but if it were to come to that, would you be willing to fight for your country?",
+            "options": {
+                "1": "Yes",
+                "2": "No"
+            }
+        },
+        {
+            "id": "Q152",
+            "text": "What do you think should be the top priority for this country in the next ten years? (First choice)",
+            "options": {
+                "1": "A high level of economic growth",
+                "2": "Making sure this country has strong defense forces",
+                "3": "Seeing that people have more say about how things are done at their jobs and in their communities",
+                "4": "Trying to make our cities and countryside more beautiful"
+            }
+        },
+        {
+            "id": "Q153",
+            "text": "What do you think should be the next most important priority for this country in the next ten years? (Second choice)",
+            "options": {
+                "1": "A high level of economic growth",
+                "2": "Making sure this country has strong defense forces",
+                "3": "Seeing that people have more say about how things are done at their jobs and in their communities",
+                "4": "Trying to make our cities and countryside more beautiful"
+            }
+        },
+        {
+            "id": "Q154",
+            "text": "If you had to choose, which one of the following would you say is most important? (First choice)",
+            "options": {
+                "1": "Maintaining order in the nation",
+                "2": "Giving people more say in important government decisions",
+                "3": "Fighting rising prices",
+                "4": "Protecting freedom of speech"
+            }
+        },
+        {
+            "id": "Q155",
+            "text": "What would be the next most important of the following? (Second choice)",
+            "options": {
+                "1": "Maintaining order in the nation",
+                "2": "Giving people more say in important government decisions",
+                "3": "Fighting rising prices",
+                "4": "Protecting freedom of speech"
+            }
+        },
+        {
+            "id": "Q156",
+            "text": "Which one of the following goals do you consider most important? (First choice)",
+            "options": {
+                "1": "A stable economy",
+                "2": "Progress toward a less impersonal and more humane society",
+                "3": "Progress toward a society in which ideas count more than money",
+                "4": "The fight against crime"
+            }
+        },
+        {
+            "id": "Q157",
+            "text": "What would be the next most important goal from the following? (Second choice)",
+            "options": {
+                "1": "A stable economy",
+                "2": "Progress toward a less impersonal and more humane society",
+                "3": "Progress toward a society in which ideas count more than money",
+                "4": "The fight against crime"
+            }
+        }
+    ],
+    "questions18": [
+        {
+            "id": "Q158",
+            "text": "Science and technology are making our lives healthier, easier, and more comfortable. On a scale of 1 to 10, where 1 means 'Completely disagree' and 10 means 'Completely agree', how much do you agree with this statement?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q159",
+            "text": "Because of science and technology, there will be more opportunities for the next generation. On a scale of 1 to 10, where 1 means 'Completely disagree' and 10 means 'Completely agree', how much do you agree with this statement?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q160",
+            "text": "We depend too much on science and not enough on faith. On a scale of 1 to 10, where 1 means 'Completely disagree' and 10 means 'Completely agree', how much do you agree with this statement?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q161",
+            "text": "One of the bad effects of science is that it breaks down people's ideas of right and wrong. On a scale of 1 to 10, where 1 means 'Completely disagree' and 10 means 'Completely agree', how much do you agree with this statement?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q162",
+            "text": "It is not important for me to know about science in my daily life. On a scale of 1 to 10, where 1 means 'Completely disagree' and 10 means 'Completely agree', how much do you agree with this statement?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q163",
+            "text": "All things considered, would you say that the world is better off, or worse off, because of science and technology? On a scale of 1 to 10, where 1 means 'The world is a lot worse off' and 10 means 'The world is a lot better off', how would you rate your opinion?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q164",
+            "text": "How important is God in your life? On a scale of 1 to 10, where 1 means 'Not at all important' and 10 means 'Very important', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q165",
+            "text": "Do you believe in God?",
+            "options": {
+                "1": "Yes",
+                "2": "No"
+            }
+        },
+        {
+            "id": "Q166",
+            "text": "Do you believe in life after death?",
+            "options": {
+                "1": "Yes",
+                "2": "No"
+            }
+        },
+        {
+            "id": "Q167",
+            "text": "Do you believe in hell?",
+            "options": {
+                "1": "Yes",
+                "2": "No"
+            }
+        },
+        {
+            "id": "Q168",
+            "text": "Do you believe in heaven?",
+            "options": {
+                "1": "Yes",
+                "2": "No"
+            }
+        },
+        {
+            "id": "Q169",
+            "text": "Whenever science and religion conflict, religion is always right. Do you strongly agree, agree, disagree, or strongly disagree?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Agree",
+                "3": "Disagree",
+                "4": "Strongly disagree"
+            }
+        },
+        {
+            "id": "Q170",
+            "text": "The only acceptable religion is my religion. Do you strongly agree, agree, disagree, or strongly disagree?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Agree",
+                "3": "Disagree",
+                "4": "Strongly disagree"
+            }
+        },
+        {
+            "id": "Q171",
+            "text": "Apart from weddings and funerals, how often do you attend religious services these days?",
+            "options": {
+                "1": "More than once a week",
+                "2": "Once a week",
+                "3": "Once a month",
+                "4": "Only on special holy days",
+                "5": "Once a year",
+                "6": "Less often",
+                "7": "Never, practically never"
+            }
+        },
+        {
+            "id": "Q172",
+            "text": "Apart from weddings and funerals, how often do you pray?",
+            "options": {
+                "1": "Several times a day",
+                "2": "Once a day",
+                "3": "Several times each week",
+                "4": "Only when attending religious services",
+                "5": "Only on special holy days",
+                "6": "Once a year",
+                "7": "Less often",
+                "8": "Never, practically never"
+            }
+        },
+        {
+            "id": "Q173",
+            "text": "Independently of whether you attend religious services or not, would you say you are...?",
+            "options": {
+                "1": "A religious person",
+                "2": "Not a religious person",
+                "3": "An atheist"
+            }
+        },
+        {
+            "id": "Q174",
+            "text": "With which one of the following statements do you agree most? The basic meaning of religion is:",
+            "options": {
+                "1": "To follow religious norms and ceremonies",
+                "2": "To do good to other people"
+            }
+        },
+        {
+            "id": "Q175",
+            "text": "And with which one of the following statements do you agree most? The basic meaning of religion is:",
+            "options": {
+                "1": "To make sense of life after death",
+                "2": "To make sense of life in this world"
+            }
+        },
+        {
+            "id": "Q176",
+            "text": "How much do you agree or disagree with the statement that nowadays one often has trouble deciding which moral rules are the right ones to follow? On a scale of 1 to 10, where 1 means 'Completely agree' and 10 means 'Completely disagree', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        }
+    ],
+    "questions19": [
+        {
+            "id": "Q177",
+            "text": "Claiming government benefits to which you are not entitled. On a scale of 1 to 10, where 1 means 'Never justifiable' and 10 means 'Always justifiable', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q178",
+            "text": "Avoiding a fare on public transport. On a scale of 1 to 10, where 1 means 'Never justifiable' and 10 means 'Always justifiable', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q179",
+            "text": "Stealing property. On a scale of 1 to 10, where 1 means 'Never justifiable' and 10 means 'Always justifiable', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q180",
+            "text": "Cheating on taxes if you have a chance. On a scale of 1 to 10, where 1 means 'Never justifiable' and 10 means 'Always justifiable', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q181",
+            "text": "Someone accepting a bribe in the course of their duties. On a scale of 1 to 10, where 1 means 'Never justifiable' and 10 means 'Always justifiable', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q182",
+            "text": "Homosexuality. On a scale of 1 to 10, where 1 means 'Never justifiable' and 10 means 'Always justifiable', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q183",
+            "text": "Prostitution. On a scale of 1 to 10, where 1 means 'Never justifiable' and 10 means 'Always justifiable', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q184",
+            "text": "Abortion. On a scale of 1 to 10, where 1 means 'Never justifiable' and 10 means 'Always justifiable', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q185",
+            "text": "Divorce. On a scale of 1 to 10, where 1 means 'Never justifiable' and 10 means 'Always justifiable', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q186",
+            "text": "Sex before marriage. On a scale of 1 to 10, where 1 means 'Never justifiable' and 10 means 'Always justifiable', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q187",
+            "text": "Suicide. On a scale of 1 to 10, where 1 means 'Never justifiable' and 10 means 'Always justifiable', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q188",
+            "text": "Euthanasia. On a scale of 1 to 10, where 1 means 'Never justifiable' and 10 means 'Always justifiable', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q189",
+            "text": "For a man to beat his wife. On a scale of 1 to 10, where 1 means 'Never justifiable' and 10 means 'Always justifiable', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q190",
+            "text": "Parents beating children. On a scale of 1 to 10, where 1 means 'Never justifiable' and 10 means 'Always justifiable', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q191",
+            "text": "Violence against other people. On a scale of 1 to 10, where 1 means 'Never justifiable' and 10 means 'Always justifiable', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q192",
+            "text": "Terrorism as a political, ideological, or religious means. On a scale of 1 to 10, where 1 means 'Never justifiable' and 10 means 'Always justifiable', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q193",
+            "text": "Having casual sex. On a scale of 1 to 10, where 1 means 'Never justifiable' and 10 means 'Always justifiable', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q194",
+            "text": "Political violence. On a scale of 1 to 10, where 1 means 'Never justifiable' and 10 means 'Always justifiable', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q195",
+            "text": "Death penalty. On a scale of 1 to 10, where 1 means 'Never justifiable' and 10 means 'Always justifiable', how would you rate this?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        }
+    ],
+    "questions20": [
+        {
+            "id": "Q196",
+            "text": "Do you think that your country’s government should or should not have the right to keep people under video surveillance in public areas?",
+            "options": {
+                "1": "Definitely should have the right",
+                "2": "Probably should have the right",
+                "3": "Probably should not have the right",
+                "4": "Definitely should not have the right"
+            }
+        },
+        {
+            "id": "Q197",
+            "text": "Do you think that your country’s government should or should not have the right to monitor all e-mails and any other information exchanged on the Internet?",
+            "options": {
+                "1": "Definitely should have the right",
+                "2": "Probably should have the right",
+                "3": "Probably should not have the right",
+                "4": "Definitely should not have the right"
+            }
+        },
+        {
+            "id": "Q198",
+            "text": "Do you think that your country’s government should or should not have the right to collect information about anyone living in this country without their knowledge?",
+            "options": {
+                "1": "Definitely should have the right",
+                "2": "Probably should have the right",
+                "3": "Probably should not have the right",
+                "4": "Definitely should not have the right"
+            }
+        },
+        {
+            "id": "Q199",
+            "text": "How interested would you say you are in politics? Are you…",
+            "options": {
+                "1": "Very interested",
+                "2": "Somewhat interested",
+                "3": "Not very interested",
+                "4": "Not at all interested"
+            }
+        },
+        {
+            "id": "Q200",
+            "text": "When you get together with your friends, would you say you discuss political matters frequently, occasionally or never?",
+            "options": {
+                "1": "Frequently",
+                "2": "Occasionally",
+                "3": "Never"
+            }
+        },
+        {
+            "id": "Q201",
+            "text": "How often do you use daily newspaper to obtain information about what is going on in this country and the world?",
+            "options": {
+                "1": "Daily",
+                "2": "Weekly",
+                "3": "Monthly",
+                "4": "Less than monthly",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "Q202",
+            "text": "How often do you use TV news to obtain information about what is going on in this country and the world?",
+            "options": {
+                "1": "Daily",
+                "2": "Weekly",
+                "3": "Monthly",
+                "4": "Less than monthly",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "Q203",
+            "text": "How often do you use radio news to obtain information about what is going on in this country and the world?",
+            "options": {
+                "1": "Daily",
+                "2": "Weekly",
+                "3": "Monthly",
+                "4": "Less than monthly",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "Q204",
+            "text": "How often do you use mobile phone to obtain information about what is going on in this country and the world?",
+            "options": {
+                "1": "Daily",
+                "2": "Weekly",
+                "3": "Monthly",
+                "4": "Less than monthly",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "Q205",
+            "text": "How often do you use email to obtain information about what is going on in this country and the world?",
+            "options": {
+                "1": "Daily",
+                "2": "Weekly",
+                "3": "Monthly",
+                "4": "Less than monthly",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "Q206",
+            "text": "How often do you use the internet to obtain information about what is going on in this country and the world?",
+            "options": {
+                "1": "Daily",
+                "2": "Weekly",
+                "3": "Monthly",
+                "4": "Less than monthly",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "Q207",
+            "text": "How often do you use social media (Facebook, Twitter, etc.) to obtain information about what is going on in this country and the world?",
+            "options": {
+                "1": "Daily",
+                "2": "Weekly",
+                "3": "Monthly",
+                "4": "Less than monthly",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "Q208",
+            "text": "How often do you talk with friends or colleagues to obtain information about what is going on in this country and the world?",
+            "options": {
+                "1": "Daily",
+                "2": "Weekly",
+                "3": "Monthly",
+                "4": "Less than monthly",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "Q209",
+            "text": "Have you ever signed a petition?",
+            "options": {
+                "1": "Have done",
+                "2": "Might do",
+                "3": "Would never do"
+            }
+        },
+        {
+            "id": "Q210",
+            "text": "Have you ever joined in boycotts?",
+            "options": {
+                "1": "Have done",
+                "2": "Might do",
+                "3": "Would never do"
+            }
+        },
+        {
+            "id": "Q211",
+            "text": "Have you ever attended peaceful demonstrations?",
+            "options": {
+                "1": "Have done",
+                "2": "Might do",
+                "3": "Would never do"
+            }
+        },
+        {
+            "id": "Q212",
+            "text": "Have you ever joined strikes?",
+            "options": {
+                "1": "Have done",
+                "2": "Might do",
+                "3": "Would never do"
+            }
+        }
+    ],
+    "questions21": [
+        {
+            "id": "Q213",
+            "text": "Have you ever donated to a group or campaign? Please tell me if you have done this, might do it, or would never do it under any circumstances.",
+            "options": {
+                "1": "Have done",
+                "2": "Might do",
+                "3": "Would never do"
+            }
+        },
+        {
+            "id": "Q214",
+            "text": "Have you ever contacted a government official? Please tell me if you have done this, might do it, or would never do it under any circumstances.",
+            "options": {
+                "1": "Have done",
+                "2": "Might do",
+                "3": "Would never do"
+            }
+        },
+        {
+            "id": "Q215",
+            "text": "Have you ever encouraged others to take action about political issues? Please tell me if you have done this, might do it, or would never do it under any circumstances.",
+            "options": {
+                "1": "Have done",
+                "2": "Might do",
+                "3": "Would never do"
+            }
+        },
+        {
+            "id": "Q216",
+            "text": "Have you ever encouraged others to vote? Please tell me if you have done this, might do it, or would never do it under any circumstances.",
+            "options": {
+                "1": "Have done",
+                "2": "Might do",
+                "3": "Would never do"
+            }
+        },
+        {
+            "id": "Q217",
+            "text": "Using Internet and social media tools like Facebook or Twitter, have you ever searched for information about politics and political events? Please tell me if you have done this, might do it, or would never do it under any circumstances.",
+            "options": {
+                "1": "Have done",
+                "2": "Might do",
+                "3": "Would never do"
+            }
+        },
+        {
+            "id": "Q218",
+            "text": "Using Internet and social media tools like Facebook or Twitter, have you ever signed an electronic petition? Please tell me if you have done this, might do it, or would never do it under any circumstances.",
+            "options": {
+                "1": "Have done",
+                "2": "Might do",
+                "3": "Would never do"
+            }
+        },
+        {
+            "id": "Q219",
+            "text": "Using Internet and social media tools like Facebook or Twitter, have you ever encouraged other people to take any form of political action? Please tell me if you have done this, might do it, or would never do it under any circumstances.",
+            "options": {
+                "1": "Have done",
+                "2": "Might do",
+                "3": "Would never do"
+            }
+        },
+        {
+            "id": "Q220",
+            "text": "Using Internet and social media tools like Facebook or Twitter, have you ever organized political activities, events, or protests? Please tell me if you have done this, might do it, or would never do it under any circumstances.",
+            "options": {
+                "1": "Have done",
+                "2": "Might do",
+                "3": "Would never do"
+            }
+        },
+        {
+            "id": "Q221",
+            "text": "When elections take place at the local level, do you vote always, usually, never, or are you not allowed to vote?",
+            "options": {
+                "1": "Always",
+                "2": "Usually",
+                "3": "Never",
+                "4": "Not allowed to vote"
+            }
+        },
+        {
+            "id": "Q222",
+            "text": "When elections take place at the national level, do you vote always, usually, never, or are you not allowed to vote?",
+            "options": {
+                "1": "Always",
+                "2": "Usually",
+                "3": "Never",
+                "4": "Not allowed to vote"
+            }
+        }
+    ],
+    "questions22": [
+        {
+            "id": "Q223",
+            "text": "If there were a national election tomorrow, for which party on this list would you vote? Just call out the number on this card. If DON'T KNOW: Which party appeals to you most?",
+            "options": {
+                "1": "Party 1",
+                "2": "Party 2",
+                "3": "Party 3",
+                "4": "etc."
+            }
+        },
+        {
+            "id": "Q224",
+            "text": "In your view, how often do the following things occur in this country’s elections? Votes are counted fairly.",
+            "options": {
+                "1": "Very often",
+                "2": "Fairly often",
+                "3": "Not often",
+                "4": "Not at all often"
+            }
+        },
+        {
+            "id": "Q225",
+            "text": "In your view, how often do the following things occur in this country’s elections? Opposition candidates are prevented from running.",
+            "options": {
+                "1": "Very often",
+                "2": "Fairly often",
+                "3": "Not often",
+                "4": "Not at all often"
+            }
+        },
+        {
+            "id": "Q226",
+            "text": "In your view, how often do the following things occur in this country’s elections? TV news favors the governing party.",
+            "options": {
+                "1": "Very often",
+                "2": "Fairly often",
+                "3": "Not often",
+                "4": "Not at all often"
+            }
+        },
+        {
+            "id": "Q227",
+            "text": "In your view, how often do the following things occur in this country’s elections? Voters are bribed.",
+            "options": {
+                "1": "Very often",
+                "2": "Fairly often",
+                "3": "Not often",
+                "4": "Not at all often"
+            }
+        },
+        {
+            "id": "Q228",
+            "text": "In your view, how often do the following things occur in this country’s elections? Journalists provide fair coverage of elections.",
+            "options": {
+                "1": "Very often",
+                "2": "Fairly often",
+                "3": "Not often",
+                "4": "Not at all often"
+            }
+        },
+        {
+            "id": "Q229",
+            "text": "In your view, how often do the following things occur in this country’s elections? Election officials are fair.",
+            "options": {
+                "1": "Very often",
+                "2": "Fairly often",
+                "3": "Not often",
+                "4": "Not at all often"
+            }
+        },
+        {
+            "id": "Q230",
+            "text": "In your view, how often do the following things occur in this country’s elections? Rich people buy elections.",
+            "options": {
+                "1": "Very often",
+                "2": "Fairly often",
+                "3": "Not often",
+                "4": "Not at all often"
+            }
+        },
+        {
+            "id": "Q231",
+            "text": "In your view, how often do the following things occur in this country’s elections? Voters are threatened with violence at the polls.",
+            "options": {
+                "1": "Very often",
+                "2": "Fairly often",
+                "3": "Not often",
+                "4": "Not at all often"
+            }
+        },
+        {
+            "id": "Q232",
+            "text": "In your view, how often do the following things occur in this country’s elections? Voters are offered a genuine choice in the elections.",
+            "options": {
+                "1": "Very often",
+                "2": "Fairly often",
+                "3": "Not often",
+                "4": "Not at all often"
+            }
+        },
+        {
+            "id": "Q233",
+            "text": "In your view, how often do the following things occur in this country’s elections? Women have equal opportunities to run the office.",
+            "options": {
+                "1": "Very often",
+                "2": "Fairly often",
+                "3": "Not often",
+                "4": "Not at all often"
+            }
+        },
+        {
+            "id": "Q234",
+            "text": "Some people think that having honest elections makes a lot of difference in their lives; other people think that it doesn’t matter much. How important would you say is having honest elections for you?",
+            "options": {
+                "1": "Very important",
+                "2": "Rather important",
+                "3": "Not very important",
+                "4": "Not at all important"
+            }
+        }
+    ],
+    "questions23": [
+        {
+            "id": "Q235",
+            "text": "Having a strong leader who does not have to bother with parliament and elections: Would you say it is a very good, fairly good, fairly bad, or very bad way of governing this country?",
+            "options": {
+                "1": "Very good",
+                "2": "Fairly good",
+                "3": "Fairly bad",
+                "4": "Very bad"
+            }
+        },
+        {
+            "id": "Q236",
+            "text": "Having experts, not government, make decisions according to what they think is best for the country: Would you say it is a very good, fairly good, fairly bad, or very bad way of governing this country?",
+            "options": {
+                "1": "Very good",
+                "2": "Fairly good",
+                "3": "Fairly bad",
+                "4": "Very bad"
+            }
+        },
+        {
+            "id": "Q237",
+            "text": "Having the army rule: Would you say it is a very good, fairly good, fairly bad, or very bad way of governing this country?",
+            "options": {
+                "1": "Very good",
+                "2": "Fairly good",
+                "3": "Fairly bad",
+                "4": "Very bad"
+            }
+        },
+        {
+            "id": "Q238",
+            "text": "Having a democratic political system: Would you say it is a very good, fairly good, fairly bad, or very bad way of governing this country?",
+            "options": {
+                "1": "Very good",
+                "2": "Fairly good",
+                "3": "Fairly bad",
+                "4": "Very bad"
+            }
+        },
+        {
+            "id": "Q239",
+            "text": "Having a system governed by religious law in which there are no political parties or elections: Would you say it is a very good, fairly good, fairly bad, or very bad way of governing this country?",
+            "options": {
+                "1": "Very good",
+                "2": "Fairly good",
+                "3": "Fairly bad",
+                "4": "Very bad"
+            }
+        },
+        {
+            "id": "Q240",
+            "text": "In political matters, people talk of 'the left' and 'the right.' How would you place your views on this scale, generally speaking? (1 means 'Left' and 10 means 'Right')",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q241",
+            "text": "Governments tax the rich and subsidize the poor: How essential do you think this is as a characteristic of democracy? (1 means 'not at all an essential characteristic of democracy' and 10 means it definitely is 'an essential characteristic of democracy')",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q242",
+            "text": "Religious authorities ultimately interpret the laws: How essential do you think this is as a characteristic of democracy? (1 means 'not at all an essential characteristic of democracy' and 10 means it definitely is 'an essential characteristic of democracy')",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q243",
+            "text": "People choose their leaders in free elections: How essential do you think this is as a characteristic of democracy? (1 means 'not at all an essential characteristic of democracy' and 10 means it definitely is 'an essential characteristic of democracy')",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q244",
+            "text": "People receive state aid for unemployment: How essential do you think this is as a characteristic of democracy? (1 means 'not at all an essential characteristic of democracy' and 10 means it definitely is 'an essential characteristic of democracy')",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q245",
+            "text": "The army takes over when government is incompetent: How essential do you think this is as a characteristic of democracy? (1 means 'not at all an essential characteristic of democracy' and 10 means it definitely is 'an essential characteristic of democracy')",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q246",
+            "text": "Civil rights protect people from state oppression: How essential do you think this is as a characteristic of democracy? (1 means 'not at all an essential characteristic of democracy' and 10 means it definitely is 'an essential characteristic of democracy')",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q247",
+            "text": "The state makes people’s incomes equal: How essential do you think this is as a characteristic of democracy? (1 means 'not at all an essential characteristic of democracy' and 10 means it definitely is 'an essential characteristic of democracy')",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q248",
+            "text": "People obey their rulers: How essential do you think this is as a characteristic of democracy? (1 means 'not at all an essential characteristic of democracy' and 10 means it definitely is 'an essential characteristic of democracy')",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q249",
+            "text": "Women have the same rights as men: How essential do you think this is as a characteristic of democracy? (1 means 'not at all an essential characteristic of democracy' and 10 means it definitely is 'an essential characteristic of democracy')",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        }
+    ],
+    "questions24": [
+        {
+            "id": "Q250",
+            "text": "How important is it for you to live in a country that is governed democratically? On this scale where 1 means it is 'not at all important' and 10 means 'absolutely important,' what position would you choose?",
+            "options": {
+                "1": "1 ",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10 "
+            }
+        },
+        {
+            "id": "Q251",
+            "text": "And how democratically is this country being governed today? Again using a scale from 1 to 10, where 1 means that it is 'not at all democratic' and 10 means that it is 'completely democratic,' what position would you choose?",
+            "options": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "Q252",
+            "text": "On a scale from 1 to 10 where '1' is 'not satisfied at all' and '10' is 'completely satisfied,' how satisfied are you with how the political system is functioning in your country these days?",
+            "options": {
+                "1": "1 (Not satisfied at all)",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10 (Completely satisfied)"
+            }
+        },
+        {
+            "id": "Q253",
+            "text": "How much respect is there for individual human rights nowadays in this country? Do you feel there is:",
+            "options": {
+                "1": "A great deal of respect for individual human rights",
+                "2": "Fairly much respect",
+                "3": "Not much respect",
+                "4": "No respect at all"
+            }
+        },
+        {
+            "id": "Q254",
+            "text": "How proud are you to be [country's nationality]? (Read out and code one answer):",
+            "options": {
+                "1": "Very proud",
+                "2": "Quite proud",
+                "3": "Not very proud",
+                "4": "Not at all proud",
+                "5": "I am not [country's nationality] (do not read out!)"
+            }
+        }
+    ],
+    "questions25": [
+        {
+            "id": "Q255",
+            "text": "How close do you feel to your [village, town, or city]? Using this card, please tell me:",
+            "options": {
+                "1": "Very close",
+                "2": "Close",
+                "3": "Not very close",
+                "4": "Not close at all"
+            }
+        },
+        {
+            "id": "Q256",
+            "text": "How close do you feel to your [county, region, district]? Using this card, please tell me:",
+            "options": {
+                "1": "Very close",
+                "2": "Close",
+                "3": "Not very close",
+                "4": "Not close at all"
+            }
+        },
+        {
+            "id": "Q257",
+            "text": "How close do you feel to your [country]? Using this card, please tell me:",
+            "options": {
+                "1": "Very close",
+                "2": "Close",
+                "3": "Not very close",
+                "4": "Not close at all"
+            }
+        },
+        {
+            "id": "Q258",
+            "text": "How close do you feel to your [continent; e.g., Europe, Asia, etc.]? Using this card, please tell me:",
+            "options": {
+                "1": "Very close",
+                "2": "Close",
+                "3": "Not very close",
+                "4": "Not close at all"
+            }
+        },
+        {
+            "id": "Q259",
+            "text": "How close do you feel to the world? Using this card, please tell me:",
+            "options": {
+                "1": "Very close",
+                "2": "Close",
+                "3": "Not very close",
+                "4": "Not close at all"
+            }
+        }
+    ]
+}

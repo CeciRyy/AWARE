@@ -1,0 +1,1868 @@
+{
+    "question1": [
+        {
+            "id": "A28_1",
+            "text": "In the past year, how often have you used newspapers?",
+            "options": {
+                "1": "Never",
+                "2": "Rarely",
+                "3": "Occasionally",
+                "4": "Frequently",
+                "5": "Very frequently"
+            }
+        },
+        {
+            "id": "A28_2",
+            "text": "In the past year, how often have you used magazines?",
+            "options": {
+                "1": "Never",
+                "2": "Rarely",
+                "3": "Occasionally",
+                "4": "Frequently",
+                "5": "Very frequently"
+            }
+        },
+        {
+            "id": "A28_3",
+            "text": "In the past year, how often have you used radio broadcasts?",
+            "options": {
+                "1": "Never",
+                "2": "Rarely",
+                "3": "Occasionally",
+                "4": "Frequently",
+                "5": "Very frequently"
+            }
+        },
+        {
+            "id": "A28_4",
+            "text": "In the past year, how often have you used television?",
+            "options": {
+                "1": "Never",
+                "2": "Rarely",
+                "3": "Occasionally",
+                "4": "Frequently",
+                "5": "Very frequently"
+            }
+        },
+        {
+            "id": "A28_5",
+            "text": "In the past year, how often have you used the Internet (including mobile internet)?",
+            "options": {
+                "1": "Never",
+                "2": "Rarely",
+                "3": "Occasionally",
+                "4": "Frequently",
+                "5": "Very frequently"
+            }
+        },
+        {
+            "id": "A28_6",
+            "text": "In the past year, how often have you used mobile push notifications?",
+            "options": {
+                "1": "Never",
+                "2": "Rarely",
+                "3": "Occasionally",
+                "4": "Frequently",
+                "5": "Very frequently"
+            }
+        },
+        {
+            "id": "A30_1",
+            "text": "In the past year, how often did you watch TV or DVDs in your free time?",
+            "options": {
+                "1": "Every day",
+                "2": "Every week",
+                "3": "Every month",
+                "4": "Once a year or less",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "A30_2",
+            "text": "In the past year, how often did you go to the cinema in your free time?",
+            "options": {
+                "1": "Every day",
+                "2": "Every week",
+                "3": "Every month",
+                "4": "Once a year or less",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "A30_3",
+            "text": "In the past year, how often did you go shopping in your free time?",
+            "options": {
+                "1": "Every day",
+                "2": "Every week",
+                "3": "Every month",
+                "4": "Once a year or less",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "A30_4",
+            "text": "In the past year, how often did you read books/newspapers/magazines in your free time?",
+            "options": {
+                "1": "Every day",
+                "2": "Every week",
+                "3": "Every month",
+                "4": "Once a year or less",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "A30_5",
+            "text": "In the past year, how often did you participate in cultural activities (e.g., concerts, performances) in your free time?",
+            "options": {
+                "1": "Every day",
+                "2": "Every week",
+                "3": "Every month",
+                "4": "Once a year or less",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "A30_6",
+            "text": "In the past year, how often did you socialize with non-cohabiting relatives in your free time?",
+            "options": {
+                "1": "Every day",
+                "2": "Every week",
+                "3": "Every month",
+                "4": "Once a year or less",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "A30_7",
+            "text": "In the past year, how often did you socialize with friends in your free time?",
+            "options": {
+                "1": "Every day",
+                "2": "Every week",
+                "3": "Every month",
+                "4": "Once a year or less",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "A30_8",
+            "text": "In the past year, how often did you listen to music at home in your free time?",
+            "options": {
+                "1": "Every day",
+                "2": "Every week",
+                "3": "Every month",
+                "4": "Once a year or less",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "A30_9",
+            "text": "In the past year, how often did you participate in physical exercise in your free time?",
+            "options": {
+                "1": "Every day",
+                "2": "Every week",
+                "3": "Every month",
+                "4": "Once a year or less",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "A30_10",
+            "text": "In the past year, how often did you attend live sports events in your free time?",
+            "options": {
+                "1": "Every day",
+                "2": "Every week",
+                "3": "Every month",
+                "4": "Once a year or less",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "A30_11",
+            "text": "In the past year, how often did you do handicrafts (e.g., embroidery, woodworking) in your free time?",
+            "options": {
+                "1": "Every day",
+                "2": "Every week",
+                "3": "Every month",
+                "4": "Once a year or less",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "A30a",
+            "text": "Do you have a mobile phone for your exclusive personal use?",
+            "options": {
+                "1": "Yes",
+                "2": "No"
+            }
+        },
+        {
+            "id": "A30b",
+            "text": "Have you used the Internet in the past 6 months (via any device such as computer, phone, smart wearable devices)?",
+            "options": {
+                "1": "Yes",
+                "2": "No"
+            }
+        },
+        {
+            "id": "A30c",
+            "text": "In the past six months, have other members of your household used the internet (including via computers, mobile phones, smart wearable devices, etc.)?",
+            "options": {
+                "1": "Yes",
+                "2": "No"
+            }
+        },
+        {
+            "id": "A31_1",
+            "text": "How often did you socialize/visit others during your free time in the past year?",
+            "options": {
+                "1": "Never",
+                "2": "Rarely",
+                "3": "Occasionally",
+                "4": "Frequently",
+                "5": "Very frequently"
+            }
+        },
+        {
+            "id": "A31_2",
+            "text": "How often did you rest and relax during your free time in the past year?",
+            "options": {
+                "1": "Never",
+                "2": "Rarely",
+                "3": "Occasionally",
+                "4": "Frequently",
+                "5": "Very frequently"
+            }
+        },
+        {
+            "id": "A31_3",
+            "text": "How often did you study/self-improve during your free time in the past year?",
+            "options": {
+                "1": "Never",
+                "2": "Rarely",
+                "3": "Occasionally",
+                "4": "Frequently",
+                "5": "Very frequently"
+            }
+        },
+        {
+            "id": "A31a",
+            "text": "How often did you engage in social activities (e.g. watching TV, dining, playing cards) with neighbors?",
+            "options": {
+                "1": "Almost daily",
+                "2": "1-2 times a week",
+                "3": "Several times a month",
+                "4": "Approximately once a month",
+                "5": "Several times a year",
+                "6": "Once a year or less",
+                "7": "Never"
+            }
+        },
+        {
+            "id": "A31b",
+            "text": "How often did you engage in social activities (e.g. visiting, watching TV, dining, playing cards) with other friends?",
+            "options": {
+                "1": "Almost daily",
+                "2": "1-2 times a week",
+                "3": "Several times a month",
+                "4": "Approximately once a month",
+                "5": "Several times a year",
+                "6": "Once a year or less",
+                "7": "Never"
+            }
+        },
+        {
+            "id": "A32",
+            "text": "How many nights were you away from home for vacation or visiting relatives/friends in the past year?",
+            "options": {
+                "1": "None",
+                "2": "1-5 nights",
+                "3": "6-10 nights",
+                "4": "11-20 nights",
+                "5": "21-30 nights",
+                "6": "Over 30 nights"
+            }
+        },
+        {
+            "id": "A33",
+            "text": "Generally speaking, would you say most people in society can be trusted?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "A34",
+            "text": "Generally speaking, do you agree that people will take advantage of you if you're not careful?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "A35",
+            "text": "Overall, how fair do you think society is today?",
+            "options": {
+                "1": "Completely unfair",
+                "2": "Somewhat unfair",
+                "3": "Neither fair nor unfair",
+                "4": "Somewhat fair",
+                "5": "Completely fair"
+            }
+        },
+        {
+            "id": "A36",
+            "text": "Overall, how happy would you say you are with your life?",
+            "options": {
+                "1": "Very unhappy",
+                "2": "Somewhat unhappy",
+                "3": "Neither happy nor unhappy",
+                "4": "Somewhat happy",
+                "5": "Very happy"
+            }
+        },
+        {
+            "id": "A38",
+            "text": "Do you think premarital sexual behavior is right or wrong?",
+            "options": {
+                "1": "Always wrong",
+                "2": "Mostly wrong",
+                "3": "Cannot say right or wrong",
+                "4": "Sometimes right",
+                "5": "Completely right"
+            }
+        },
+        {
+            "id": "A39",
+            "text": "Do you think extramarital sexual behavior is right or wrong?",
+            "options": {
+                "1": "Always wrong",
+                "2": "Mostly wrong",
+                "3": "Cannot say right or wrong",
+                "4": "Sometimes right",
+                "5": "Completely right"
+            }
+        },
+        {
+            "id": "A40",
+            "text": "Do you think sexual behavior between same-sex individuals is right or wrong?",
+            "options": {
+                "1": "Always wrong",
+                "2": "Mostly wrong",
+                "3": "Cannot say right or wrong",
+                "4": "Sometimes right",
+                "5": "Completely right"
+            }
+        },
+        {
+            "id": "A41",
+            "text": "Who should be mainly responsible for the elderly care of parents with children?",
+            "options": {
+                "1": "Primarily the government",
+                "2": "Primarily the children",
+                "3": "Primarily the elderly themselves",
+                "4": "Shared responsibility among government, children, and the elderly"
+            }
+        },
+        {
+            "id": "A42_1",
+            "text": "Do you agree with the following statement: Men should focus on their careers while women should focus on family?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "A42_2",
+            "text": "Do you agree with the following statement: Men are naturally more capable than women?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "A42_3",
+            "text": "Do you agree with the following statement: It's more important for women to marry well than to have a successful career?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "A42_4",
+            "text": "Do you agree with the following statement: Female employees should be laid off first during economic downturns?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "A42_5",
+            "text": "Do you agree with the following statement: Husbands and wives should equally share household chores?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "A44",
+            "text": "Did you vote in the last neighborhood/ village committee election?",
+            "options": {
+                "1": "Yes",
+                "2": "No",
+                "3": "Not eligible to vote"
+            }
+        },
+        {
+            "id": "A45",
+            "text": "Are you currently a trade union member?",
+            "options": {
+                "1": "Yes",
+                "2": "Was a member before, but not now",
+                "3": "Never been a member"
+            }
+        },
+        {
+            "id": "A46",
+            "text": "Do you agree that the government should not interfere with people criticizing the government in public places?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "A47",
+            "text": "Do you agree that the number of children to have is a personal matter and the government should not interfere?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "A48",
+            "text": "Do you agree that choosing where to work and live is personal freedom and the government should not interfere?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "A49",
+            "text": "How would you rate your ability to understand spoken Mandarin?",
+            "options": {
+                "1": "Cannot understand at all",
+                "2": "Poor",
+                "3": "Average",
+                "4": "Good",
+                "5": "Very good"
+            }
+        },
+        {
+            "id": "A50",
+            "text": "How would you rate your ability to speak Mandarin?",
+            "options": {
+                "1": "Cannot speak at all",
+                "2": "Poor",
+                "3": "Average",
+                "4": "Good",
+                "5": "Very good"
+            }
+        },
+        {
+            "id": "A51",
+            "text": "How would you rate your ability to understand spoken English?",
+            "options": {
+                "1": "Cannot understand at all",
+                "2": "Poor",
+                "3": "Average",
+                "4": "Good",
+                "5": "Very good"
+            }
+        },
+        {
+            "id": "A52",
+            "text": "How would you rate your ability to speak English?",
+            "options": {
+                "1": "Cannot speak at all",
+                "2": "Poor",
+                "3": "Average",
+                "4": "Good",
+                "5": "Very good"
+            }
+        },
+        {
+            "id": "C2_C201",
+            "text": "Do you agree with the following statement: Fathers should not slow down their career advancement for childcare responsibilities compared to mothers?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "C2_C202",
+            "text": "Do you agree with the following statement: Being a mother is one of the most fulfilling roles for women?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "C2_C203",
+            "text": "Do you agree with the following statement: Parents should purchase housing for their children?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "C2_C204",
+            "text": "Do you agree with the following statement: Children should be the top priority in a family?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "C2_C205",
+            "text": "Do you agree with the following statement: Having one's own property is a prerequisite for having children?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "C2_C206",
+            "text": "Do you agree with the following statement: People should have children to fulfill their parents' wishes even if they personally don't want to?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "D27_a",
+            "text": "During severe pandemic situations, do you think the government has the right to shut down businesses or workplaces?",
+            "options": {
+                "1": "Definitely has the right",
+                "2": "Probably has the right",
+                "3": "Probably does not have the right",
+                "4": "Definitely does not have the right"
+            }
+        },
+        {
+            "id": "D27_b",
+            "text": "During severe pandemic situations, do you think the government has the right to require people to stay at home?",
+            "options": {
+                "1": "Definitely has the right",
+                "2": "Probably has the right",
+                "3": "Probably does not have the right",
+                "4": "Definitely does not have the right"
+            }
+        },
+        {
+            "id": "D27_c",
+            "text": "During severe pandemic situations, do you think the government has the right to monitor and track infected individuals through digital devices (e.g., mobile phones)?",
+            "options": {
+                "1": "Definitely has the right",
+                "2": "Probably has the right",
+                "3": "Probably does not have the right",
+                "4": "Definitely does not have the right"
+            }
+        },
+        {
+            "id": "D27_d",
+            "text": "During severe pandemic situations, do you think the government has the right to require people to wear masks?",
+            "options": {
+                "1": "Definitely has the right",
+                "2": "Probably has the right",
+                "3": "Probably does not have the right",
+                "4": "Definitely does not have the right"
+            }
+        },
+        {
+            "id": "D27_e",
+            "text": "During severe pandemic situations, do you think the government has the right to prohibit public gatherings?",
+            "options": {
+                "1": "Definitely has the right",
+                "2": "Probably has the right",
+                "3": "Probably does not have the right",
+                "4": "Definitely does not have the right"
+            }
+        },
+        {
+            "id": "D29_a",
+            "text": "During severe pandemic situations, do you think the Chinese government has the right to quarantine infected individuals?",
+            "options": {
+                "1": "Definitely has the right",
+                "2": "Probably has the right",
+                "3": "Probably does not have the right",
+                "4": "Definitely does not have the right"
+            }
+        },
+        {
+            "id": "D29_b",
+            "text": "During severe pandemic situations, do you think the Chinese government has the right to temporarily close primary/secondary schools and kindergartens?",
+            "options": {
+                "1": "Definitely has the right",
+                "2": "Probably has the right",
+                "3": "Probably does not have the right",
+                "4": "Definitely does not have the right"
+            }
+        },
+        {
+            "id": "D29_c",
+            "text": "During severe pandemic situations, do you think the Chinese government has the right to close national borders?",
+            "options": {
+                "1": "Definitely has the right",
+                "2": "Probably has the right",
+                "3": "Probably does not have the right",
+                "4": "Definitely does not have the right"
+            }
+        },
+        {
+            "id": "D30_a",
+            "text": "How has China's COVID-19 response measures affected your confidence in the healthcare system?",
+            "options": {
+                "1": "Increased significantly",
+                "2": "Increased somewhat",
+                "3": "Remained basically unchanged",
+                "4": "Decreased somewhat",
+                "5": "Decreased significantly"
+            }
+        },
+        {
+            "id": "D30_b",
+            "text": "How has China's COVID-19 response measures affected your confidence in the government?",
+            "options": {
+                "1": "Increased significantly",
+                "2": "Increased somewhat",
+                "3": "Remained basically unchanged",
+                "4": "Decreased somewhat",
+                "5": "Decreased significantly"
+            }
+        },
+        {
+            "id": "D34_a",
+            "text": "Do you agree that most people become overweight because they are lazy?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Agree",
+                "3": "Neither agree nor disagree",
+                "4": "Disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "D34_b",
+            "text": "Do you agree that most people get infected with COVID-19 because they are careless?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Agree",
+                "3": "Neither agree nor disagree",
+                "4": "Disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "E34",
+            "text": "Generally speaking, do you believe most people can be trusted, or do you think you need to be very careful when dealing with people?",
+            "options": {
+                "1": "Most people can almost always be trusted",
+                "2": "People can generally be trusted",
+                "3": "You often need to be very careful when dealing with people",
+                "4": "You almost always need to be very careful when dealing with people"
+            }
+        },
+        {
+            "id": "E50_A",
+            "text": "Do you agree with the following statement: Elderly people receive more government benefits than they deserve?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Agree",
+                "3": "Disagree",
+                "4": "Strongly disagree"
+            }
+        },
+        {
+            "id": "E50_B",
+            "text": "Do you agree with the following statement: Elderly people are a burden to society?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Agree",
+                "3": "Disagree",
+                "4": "Strongly disagree"
+            }
+        },
+        {
+            "id": "E50_C",
+            "text": "Do you agree with the following statement: Elderly people have excessive political influence?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Agree",
+                "3": "Disagree",
+                "4": "Strongly disagree"
+            }
+        },
+        {
+            "id": "D1",
+            "text": "Overall, how happy do you feel about your life?",
+            "options": {
+                "1": "Completely happy",
+                "2": "Very happy",
+                "3": "Fairly happy",
+                "4": "Neither happy nor unhappy",
+                "5": "Fairly unhappy",
+                "6": "Very unhappy",
+                "7": "Completely unhappy"
+            }
+        },
+        {
+            "id": "D2",
+            "text": "Overall, how much confidence do you have in China's healthcare system?",
+            "options": {
+                "1": "Complete confidence",
+                "2": "High confidence",
+                "3": "Some confidence",
+                "4": "Almost no confidence",
+                "5": "No confidence at all"
+            }
+        },
+        {
+            "id": "D3",
+            "text": "Do you think it is fair that higher-income people can afford better healthcare than lower-income people?",
+            "options": {
+                "1": "Very fair",
+                "2": "Fairly fair",
+                "3": "Neither fair nor unfair",
+                "4": "Fairly unfair",
+                "5": "Very unfair"
+            }
+        },
+        {
+            "id": "D4_a",
+            "text": "Do you agree with the following statement: People often use healthcare services beyond what is necessary?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Agree",
+                "3": "Neither agree nor disagree",
+                "4": "Disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "D4_b",
+            "text": "Do you agree with the following statement: The government should only provide basic healthcare services?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Agree",
+                "3": "Neither agree nor disagree",
+                "4": "Disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "D4_c",
+            "text": "Do you agree with the following statement: China's healthcare system is generally inefficient?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Agree",
+                "3": "Neither agree nor disagree",
+                "4": "Disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "D5",
+            "text": "Are you willing to pay higher taxes to improve China's universal healthcare system?",
+            "options": {
+                "1": "Very willing",
+                "2": "Somewhat willing",
+                "3": "Neither willing nor unwilling",
+                "4": "Somewhat unwilling",
+                "5": "Very unwilling"
+            }
+        },
+        {
+            "id": "D6_a",
+            "text": "Do you agree with the following statement: People should receive free healthcare even if they don't have Chinese citizenship?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Agree",
+                "3": "Neither agree nor disagree",
+                "4": "Disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "D6_b",
+            "text": "Do you agree with the following statement: People should receive free healthcare even if they engage in health-harming behaviors (e.g., smoking, drug use)?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Agree",
+                "3": "Neither agree nor disagree",
+                "4": "Disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "D7_a",
+            "text": "How do you compare the accessibility of healthcare services between the following groups in China: Rich people versus poor people?",
+            "options": {
+                "1": "Much easier for rich",
+                "2": "Somewhat easier for rich",
+                "3": "About the same",
+                "4": "Somewhat easier for poor",
+                "5": "Much easier for poor"
+            }
+        },
+        {
+            "id": "D7_b",
+            "text": "How do you compare the accessibility of healthcare services between the following groups in China: Elderly versus young people?",
+            "options": {
+                "1": "Much easier for elderly",
+                "2": "Somewhat easier for elderly",
+                "3": "About the same",
+                "4": "Somewhat easier for young",
+                "5": "Much easier for young"
+            }
+        },
+        {
+            "id": "D7_c",
+            "text": "How do you compare the accessibility of healthcare services between the following groups in China: Women versus men?",
+            "options": {
+                "1": "Much easier for women",
+                "2": "Somewhat easier for women",
+                "3": "About the same",
+                "4": "Somewhat easier for men",
+                "5": "Much easier for men"
+            }
+        },
+        {
+            "id": "D7_d",
+            "text": "How do you compare the accessibility of healthcare services between the following groups in China: Chinese citizens versus foreigners?",
+            "options": {
+                "1": "Much easier for Chinese",
+                "2": "Somewhat easier for Chinese",
+                "3": "About the same",
+                "4": "Somewhat easier for foreigners",
+                "5": "Much easier for foreigners"
+            }
+        },
+        {
+            "id": "D35_1",
+            "text": "To what extent do you agree with the following statement: Society provides people with increasingly better opportunities?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_2",
+            "text": "To what extent do you agree with the following statement: With age, I've gained insights from life that make me stronger and more capable?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_3",
+            "text": "To what extent do you agree with the following statement: The life goals I set mostly motivate rather than discourage me?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_4",
+            "text": "To what extent do you agree with the following statement: I often feel like I'm just drifting through life?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_5",
+            "text": "To what extent do you agree with the following statement: I'm unclear about the meaning of what I do in life?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_6",
+            "text": "To what extent do you agree with the following statement: I often feel uncomfortable in certain parts of my body?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_7",
+            "text": "To what extent do you agree with the following statement: Compared to others around me, I feel content?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_8",
+            "text": "To what extent do you agree with the following statement: I'm satisfied with my household income?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_9",
+            "text": "To what extent do you agree with the following statement: I often get upset over minor things?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_10",
+            "text": "To what extent do you agree with the following statement: I'm very troubled by my health condition?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_11",
+            "text": "I often find it difficult to build friendships with others",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_12",
+            "text": "I generally like my personality",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_13",
+            "text": "I feel that most people have more friends than I do",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_14",
+            "text": "I feel particularly happy when with family members",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_15",
+            "text": "I have worse luck than others",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_16",
+            "text": "I feel very confident about societal development",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_17",
+            "text": "Compared to people around me, I feel disadvantaged",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_18",
+            "text": "When encountering unhappy events, I remain dispirited for a long time",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_19",
+            "text": "I feel pleased about my personal growth in recent years",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_20",
+            "text": "I sometimes find it difficult to communicate with family members (including parents, spouse, children, etc.)",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "D35_21",
+            "text": "I am satisfied with the natural environment surrounding me",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Disagree",
+                "3": "Somewhat disagree",
+                "4": "Somewhat agree",
+                "5": "Agree",
+                "6": "Strongly agree"
+            }
+        },
+        {
+            "id": "H12_1",
+            "text": "To what extent do you agree with the following statement: The current population size is approaching Earth's carrying capacity?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Somewhat agree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "H12_2",
+            "text": "To what extent do you agree with the following statement: Humans are paramount and can alter natural environments to meet their needs?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Somewhat agree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "H12_3",
+            "text": "To what extent do you agree with the following statement: Human destruction of nature often leads to catastrophic consequences?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Somewhat agree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "H12_4",
+            "text": "To what extent do you agree with the following statement: Environmental improvement is entirely possible through human ingenuity?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Somewhat agree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "H12_5",
+            "text": "To what extent do you agree with the following statement: Humans are currently abusing and damaging the environment?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Somewhat agree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "H12_6",
+            "text": "To what extent do you agree with the following statement: Earth's natural resources are sufficient if we know how to develop them?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Somewhat agree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "H12_7",
+            "text": "To what extent do you agree with the following statement: Animals and plants have equal rights to exist as humans?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Somewhat agree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "H12_8",
+            "text": "To what extent do you agree with the following statement: Nature's self-balancing capacity is strong enough to withstand impacts from modern industrial society?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Somewhat agree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "H12_9",
+            "text": "To what extent do you agree with the following statement: Despite special abilities, humans remain subject to natural laws?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Somewhat agree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "H12_10",
+            "text": "To what extent do you agree with the following statement: The so-called 'environmental crisis' is an exaggerated concept?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Somewhat agree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "H12_11",
+            "text": "To what extent do you agree with the following statement: Earth is like a spaceship with very limited space and resources?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Somewhat agree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "H12_12",
+            "text": "To what extent do you agree with the following statement: Humans are born to be masters and rule over other parts of nature?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Somewhat agree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "H12_13",
+            "text": "To what extent do you agree with the following statement: The balance of nature is fragile and easily disrupted?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Somewhat agree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "H12_14",
+            "text": "To what extent do you agree with the following statement: Humans will eventually understand natural laws thoroughly to control nature?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Somewhat agree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "H12_15",
+            "text": "To what extent do you agree with the following statement: Continuing current trends will lead to severe environmental disasters soon?",
+            "options": {
+                "1": "Strongly agree",
+                "2": "Somewhat agree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat disagree",
+                "5": "Strongly disagree"
+            }
+        },
+        {
+            "id": "P1a",
+            "text": "In your opinion, which of the following is the most important issue in China today?",
+            "options": {
+                "1": "Healthcare",
+                "2": "Education",
+                "3": "Crime",
+                "4": "Environment",
+                "5": "Immigration",
+                "6": "Economy",
+                "7": "Terrorism",
+                "8": "Poverty",
+                "9": "None of the above"
+            }
+        },
+        {
+            "id": "P1b",
+            "text": "In your opinion, which of the following is the second most important issue in China today?",
+            "options": {
+                "1": "Healthcare",
+                "2": "Education",
+                "3": "Crime",
+                "4": "Environment",
+                "5": "Immigration",
+                "6": "Economy",
+                "7": "Terrorism",
+                "8": "Poverty",
+                "9": "None of the above"
+            }
+        },
+        {
+            "id": "P2_1",
+            "text": "To what extent do you agree with the following statement: Private enterprises are the best way to solve China's economic problems?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "P2_2",
+            "text": "To what extent do you agree with the following statement: Narrowing the wealth gap is the government's responsibility?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "P2_3",
+            "text": "To what extent do you agree with the following statement: China should restrict imports of foreign products to protect its domestic economy?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "P2_4",
+            "text": "To what extent do you agree with the following statement: China should restrict immigration to protect its domestic lifestyle?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "P2_5",
+            "text": "To what extent do you agree with the following statement: International organizations have taken too much power from our government?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "P3a",
+            "text": "In your opinion, what should be China's top priority at present?",
+            "options": {
+                "1": "Maintain domestic order",
+                "2": "Give citizens more say in government decision-making",
+                "3": "Curb price increases",
+                "4": "Protect freedom of speech"
+            }
+        },
+        {
+            "id": "P3b",
+            "text": "What do you consider should be China's second priority at present?",
+            "options": {
+                "1": "Maintain domestic order",
+                "2": "Give citizens more say in government decision-making",
+                "3": "Curb price increases",
+                "4": "Protect freedom of speech"
+            }
+        },
+        {
+            "id": "P4b",
+            "text": "Generally speaking, do you believe most people can be trusted, or do you think you need to be very careful when dealing with people?",
+            "options": {
+                "1": "People can always be trusted",
+                "2": "People can usually be trusted",
+                "3": "You can never be too careful when dealing with people",
+                "4": "You should always be extremely careful when dealing with people"
+            }
+        },
+        {
+            "id": "P4c",
+            "text": "Overall, would you say most people can be trusted or that you need to be very cautious in interpersonal interactions?",
+            "options": {
+                "1": "People can almost always be trusted",
+                "2": "People can often be trusted",
+                "3": "You often need to be very cautious when dealing with people",
+                "4": "You almost always need to be very cautious when dealing with people"
+            }
+        },
+        {
+            "id": "P6",
+            "text": "Overall, how concerned are you about environmental issues?",
+            "options": {
+                "1": "Not at all concerned",
+                "2": "Slightly unconcerned",
+                "3": "Neutral",
+                "4": "Moderately concerned",
+                "5": "Very concerned"
+            }
+        },
+        {
+            "id": "P7",
+            "text": "Which of the following environmental issues do you consider the most critical for China currently?",
+            "options": {
+                "1": "Air pollution",
+                "2": "Chemical fertilizer and pesticide pollution",
+                "3": "Water scarcity",
+                "4": "Water pollution",
+                "5": "Nuclear waste",
+                "6": "Domestic waste management",
+                "7": "Climate change",
+                "8": "Genetically modified food",
+                "9": "Depletion of natural resources",
+                "10": "None of the above"
+            }
+        },
+        {
+            "id": "P8",
+            "text": "Which statement about global climate change best aligns with your view?",
+            "options": {
+                "1": "Global climate has not changed",
+                "2": "Global climate change is mainly due to natural causes",
+                "3": "Natural and human factors contribute equally to climate change",
+                "4": "Global climate change is primarily caused by human activities"
+            }
+        },
+        {
+            "id": "P9a",
+            "text": "How do you perceive the impact of climate change on the world? (0 = Very bad, 10 = Very good). Please select a number between 0-10.",
+            "options": {
+                "0": "0",
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "P9b",
+            "text": "How do you perceive the impact of climate change on your country? (0 = Very bad, 10 = Very good). Please select a number between 0-10.",
+            "options": {
+                "0": "0",
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9",
+                "10": "10"
+            }
+        },
+        {
+            "id": "P10_1",
+            "text": "To what extent do you agree or disagree that modern science will solve environmental problems without significantly changing our way of life?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "P10_2",
+            "text": "To what extent do you agree or disagree that we worry too much about future environmental conditions and not enough about current prices and employment?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "P10_3",
+            "text": "To what extent do you agree or disagree that almost everything we do in modern life has an impact on the environment?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "P10_4",
+            "text": "To what extent do you agree or disagree that the harm caused by human progress to the environment is somewhat exaggerated?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "P10_5",
+            "text": "To what extent do you agree or disagree that China needs economic growth to protect the environment?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "P10_6",
+            "text": "To what extent do you agree or disagree that economic growth is always harmful to the environment?",
+            "options": {
+                "1": "Strongly disagree",
+                "2": "Somewhat disagree",
+                "3": "Neither agree nor disagree",
+                "4": "Somewhat agree",
+                "5": "Strongly agree"
+            }
+        },
+        {
+            "id": "P11a",
+            "text": "To what extent are you willing to pay a higher price to protect the environment?",
+            "options": {
+                "1": "Very willing",
+                "2": "Somewhat willing",
+                "3": "Neither willing nor unwilling",
+                "4": "Not very willing",
+                "5": "Very unwilling"
+            }
+        },
+        {
+            "id": "P11b",
+            "text": "To what extent are you willing to pay higher taxes to protect the environment?",
+            "options": {
+                "1": "Very willing",
+                "2": "Somewhat willing",
+                "3": "Neither willing nor unwilling",
+                "4": "Not very willing",
+                "5": "Very unwilling"
+            }
+        },
+        {
+            "id": "P11c",
+            "text": "To what extent are you willing to lower your living standards to protect the environment?",
+            "options": {
+                "1": "Very willing",
+                "2": "Somewhat willing",
+                "3": "Neither willing nor unwilling",
+                "4": "Not very willing",
+                "5": "Very unwilling"
+            }
+        },
+        {
+            "id": "P11d",
+            "text": "To what extent are you willing to accept a reduction in the area of national nature reserves for economic development?",
+            "options": {
+                "1": "Very willing",
+                "2": "Somewhat willing",
+                "3": "Neither willing nor unwilling",
+                "4": "Not very willing",
+                "5": "Very unwilling"
+            }
+        },
+        {
+            "id": "P12_1",
+            "text": "To what extent do you agree that people like me find it difficult to contribute to environmental protection?",
+            "options": {
+                "1": "Completely disagree",
+                "2": "Somewhat disagree",
+                "3": "Neutral",
+                "4": "Somewhat agree",
+                "5": "Completely agree"
+            }
+        },
+        {
+            "id": "P12_2",
+            "text": "To what extent do you agree that even if it costs more money and time, I will do things that benefit the environment?",
+            "options": {
+                "1": "Completely disagree",
+                "2": "Somewhat disagree",
+                "3": "Neutral",
+                "4": "Somewhat agree",
+                "5": "Completely agree"
+            }
+        },
+        {
+            "id": "P12_3",
+            "text": "To what extent do you agree that there are more important things in life than environmental protection?",
+            "options": {
+                "1": "Completely disagree",
+                "2": "Somewhat disagree",
+                "3": "Neutral",
+                "4": "Somewhat agree",
+                "5": "Completely agree"
+            }
+        },
+        {
+            "id": "P12_4",
+            "text": "To what extent do you agree that my efforts to protect the environment are meaningless unless everyone does it?",
+            "options": {
+                "1": "Completely disagree",
+                "2": "Somewhat disagree",
+                "3": "Neutral",
+                "4": "Somewhat agree",
+                "5": "Completely agree"
+            }
+        },
+        {
+            "id": "P12_5",
+            "text": "To what extent do you agree that many statements about environmental threats are exaggerated?",
+            "options": {
+                "1": "Completely disagree",
+                "2": "Somewhat disagree",
+                "3": "Neutral",
+                "4": "Somewhat agree",
+                "5": "Completely agree"
+            }
+        },
+        {
+            "id": "P12_6",
+            "text": "To what extent do you agree that it is difficult for me to determine whether my current lifestyle is harmful or beneficial to the environment?",
+            "options": {
+                "1": "Completely disagree",
+                "2": "Somewhat disagree",
+                "3": "Neutral",
+                "4": "Somewhat agree",
+                "5": "Completely agree"
+            }
+        },
+        {
+            "id": "P12_7",
+            "text": "To what extent do you agree that environmental issues directly affect my daily life?",
+            "options": {
+                "1": "Completely disagree",
+                "2": "Somewhat disagree",
+                "3": "Neutral",
+                "4": "Somewhat agree",
+                "5": "Completely agree"
+            }
+        },
+        {
+            "id": "P13a",
+            "text": "How harmful do you think air pollution caused by vehicle exhaust emissions is to the environment?",
+            "options": {
+                "1": "Extremely harmful to the environment",
+                "2": "Very harmful",
+                "3": "Somewhat harmful",
+                "4": "Not very harmful",
+                "5": "Not harmful at all"
+            }
+        },
+        {
+            "id": "P13b",
+            "text": "How harmful do you think air pollution caused by industrial emissions is to the environment?",
+            "options": {
+                "1": "Extremely harmful to the environment",
+                "2": "Very harmful",
+                "3": "Somewhat harmful",
+                "4": "Not very harmful",
+                "5": "Not harmful at all"
+            }
+        },
+        {
+            "id": "P13c",
+            "text": "How harmful do you think pesticides and fertilizers used in agricultural production are to the environment?",
+            "options": {
+                "1": "Extremely harmful to the environment",
+                "2": "Very harmful",
+                "3": "Somewhat harmful",
+                "4": "Not very harmful",
+                "5": "Not harmful at all"
+            }
+        },
+        {
+            "id": "P13d",
+            "text": "How harmful do you think the pollution of China's rivers, lakes, and water bodies is to the environment?",
+            "options": {
+                "1": "Extremely harmful to the environment",
+                "2": "Very harmful",
+                "3": "Somewhat harmful",
+                "4": "Not very harmful",
+                "5": "Not harmful at all"
+            }
+        },
+        {
+            "id": "P13e",
+            "text": "How harmful do you think global temperature rise caused by climate change is to the environment?",
+            "options": {
+                "1": "Extremely harmful to the environment",
+                "2": "Very harmful",
+                "3": "Somewhat harmful",
+                "4": "Not very harmful",
+                "5": "Not harmful at all"
+            }
+        },
+        {
+            "id": "P13f",
+            "text": "How harmful do you think genetically modified crops are to the environment?",
+            "options": {
+                "1": "Extremely harmful to the environment",
+                "2": "Very harmful",
+                "3": "Somewhat harmful",
+                "4": "Not very harmful",
+                "5": "Not harmful at all"
+            }
+        },
+        {
+            "id": "P13g",
+            "text": "How harmful do you think nuclear power plants are to the environment?",
+            "options": {
+                "1": "Extremely harmful to the environment",
+                "2": "Very harmful",
+                "3": "Somewhat harmful",
+                "4": "Not very harmful",
+                "5": "Not harmful at all"
+            }
+        },
+        {
+            "id": "P14a",
+            "text": "Which of the following methods do you think is the best way for China's industrial and commercial enterprises to protect the environment?",
+            "options": {
+                "1": "Impose heavy penalties on enterprises that damage the environment",
+                "2": "Provide tax incentives to enterprises that protect the environment",
+                "3": "Offer more information and training on the benefits of environmental protection to enterprises"
+            }
+        },
+        {
+            "id": "P14b",
+            "text": "Which of the following methods do you think is the best way for China's public and households to protect the environment?",
+            "options": {
+                "1": "Impose heavy penalties on individuals who damage the environment",
+                "2": "Provide tax incentives to individuals who protect the environment",
+                "3": "Offer more information and training on the benefits of environmental protection to individuals"
+            }
+        },
+        {
+            "id": "P15",
+            "text": "How much do you like participating in outdoor activities in nature, if possible?",
+            "options": {
+                "1": "Do not like at all",
+                "2": "Like a little",
+                "3": "Like somewhat",
+                "4": "Like quite a bit",
+                "5": "Like very much"
+            }
+        },
+        {
+            "id": "P16",
+            "text": "How frequently did you participate in outdoor recreational activities (e.g., hiking, birdwatching, swimming, skiing) in the past 12 months?",
+            "options": {
+                "1": "Almost daily",
+                "2": "Several times a week",
+                "3": "Several times a month",
+                "4": "Several times a year",
+                "5": "Never"
+            }
+        },
+        {
+            "id": "P19a",
+            "text": "How often do you specifically sort glass, aluminum cans, plastics, or newspapers for recycling?",
+            "options": {
+                "1": "Always",
+                "2": "Often",
+                "3": "Sometimes",
+                "4": "Never",
+                "98": "No recycling system where I live"
+            }
+        },
+        {
+            "id": "P19b",
+            "text": "How often do you avoid purchasing certain products for environmental protection purposes?",
+            "options": {
+                "1": "Always",
+                "2": "Often",
+                "3": "Sometimes",
+                "4": "Never"
+            }
+        },
+        {
+            "id": "P20",
+            "text": "Have you joined any organizations aimed at environmental protection?",
+            "options": {
+                "1": "Yes",
+                "2": "No"
+            }
+        },
+        {
+            "id": "P21_1",
+            "text": "In the past 5 years, have you signed a petition on an environmental issue?",
+            "options": {
+                "1": "Yes",
+                "2": "No"
+            }
+        },
+        {
+            "id": "P21_2",
+            "text": "In the past 5 years, have you donated money to environmental groups?",
+            "options": {
+                "1": "Yes",
+                "2": "No"
+            }
+        },
+        {
+            "id": "P21_3",
+            "text": "In the past 5 years, have you participated in protests or demonstrations regarding environmental issues?",
+            "options": {
+                "1": "Yes",
+                "2": "No"
+            }
+        }
+    ]
+}
