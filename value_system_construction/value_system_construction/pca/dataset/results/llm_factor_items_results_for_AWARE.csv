@@ -1,0 +1,78 @@
+factor_name,factor,loading,high_level_value
+Factor1,Motivation,0.6085421761538515,Actualization
+Factor1,Self-Efficacy,0.6037805287817005,Actualization
+Factor1,Self-Confidence,0.5974754931621168,Actualization
+Factor1,Fulfillment,0.5837660306251983,Actualization
+Factor1,Self-Esteem,0.5577877260132551,Actualization
+Factor1,Self-Actualization,0.5382953271037353,Actualization
+Factor1,Success,0.5250891305883512,Actualization
+Factor1,Self-Fulfillment,0.5180857947541277,Actualization
+Factor1,Goal Orientation,0.4967586575632907,Actualization
+Factor1,Self-Assurance,0.4948469788334225,Actualization
+Factor1,Vitality,0.4905792290918137,Actualization
+Factor1,Self-Worth,0.4806202958975057,Actualization
+Factor1,Personal Growth,0.4790834709574109,Actualization
+Factor1,Purpose,0.47768464884655193,Actualization
+Factor1,Engagement,0.47383373510695065,Actualization
+Factor1,Personal Development,0.4636164081555069,Actualization
+Factor1,Proactivity,0.46243807834223966,Actualization
+Factor1,Ambition,0.4561661006311797,Actualization
+Factor1,Satisfaction,0.44808055686448317,Actualization
+Factor1,Competence,0.447201866233161,Actualization
+Factor1,Enrichment,0.44537985039951183,Actualization
+Factor1,Aspiration,0.43531648349122287,Actualization
+Factor1,Self-Improvement,0.4215726844989988,Actualization
+Factor2,Credibility,0.5789991179601178,Authenticity
+Factor2,Intellectual Rigor,0.5499320318040484,Authenticity
+Factor2,Truth,0.5059616917220688,Authenticity
+Factor2,Realism,0.5033328494602831,Authenticity
+Factor2,Rationality,0.4826956076513861,Authenticity
+Factor2,Responsibility,0.48046698255973547,Authenticity
+Factor2,Professionalism,0.47872082420186796,Authenticity
+Factor2,Truthfulness,0.4679132250853915,Authenticity
+Factor2,Critical Thinking,0.43817359169790554,Authenticity
+Factor2,Intellectual Honesty,0.432349568712995,Authenticity
+Factor2,Reason,0.4300211936889483,Authenticity
+Factor2,Intellectualism,0.42972043627907336,Authenticity
+Factor2,Clarity,0.4211723532133864,Authenticity
+Factor2,Self-Discipline,0.4192459371529499,Authenticity
+Factor2,Self-Control,0.4187190900320582,Authenticity
+Factor2,Objectivity,0.41777890263273365,Authenticity
+Factor2,Spontaneity,0.40520311256587094,Authenticity
+Factor2,Discernment,0.404019872607679,Authenticity
+Factor3,Social Connection,0.6611635507716171,Relatedness
+Factor3,Belonging,0.6112493824003211,Relatedness
+Factor3,Interdependence,0.6015065780211432,Relatedness
+Factor3,Relationships,0.5938632407635546,Relatedness
+Factor3,Community,0.585600796909304,Relatedness
+Factor3,Social Inclusion,0.5488379979508301,Relatedness
+Factor3,Cooperation,0.5477455702992379,Relatedness
+Factor3,Relationship,0.5222281510264364,Relatedness
+Factor3,Interconnectedness,0.5199565293263374,Relatedness
+Factor3,Community Support,0.5083956625076721,Relatedness
+Factor3,Interpersonal Skills,0.48327069372704523,Relatedness
+Factor3,Community Engagement,0.4829030369590823,Relatedness
+Factor3,Social Harmony,0.4711111875202237,Relatedness
+Factor3,Positivity,0.4629063993893904,Relatedness
+Factor3,Social Intelligence,0.4604817564262737,Relatedness
+Factor3,Solidarity,0.4530225157490118,Relatedness
+Factor3,Collectivism,0.439381583319202,Relatedness
+Factor3,Harmony,0.42941231780649947,Relatedness
+Factor3,Openness,0.4270514297121314,Relatedness
+Factor3,Friendliness,0.4249307345262587,Relatedness
+Factor3,Communication,0.40302242940834127,Relatedness
+Factor4,Intellectual Curiosity,0.5012098496510644,Epistemic Need
+Factor4,Intellectual Growth,0.4740100798293424,Epistemic Need
+Factor4,Complexity,0.4538242592458984,Epistemic Need
+Factor4,Openness To Experience,0.42090039935351864,Epistemic Need
+Factor4,Inspiration,0.41005478154109365,Epistemic Need
+Factor4,Creativity,0.40088885760607085,Epistemic Need
+Factor5,Emotional Well-Being,0.566616799220958,Well-Being
+Factor5,Well-Being,0.5339345399815826,Well-Being
+Factor5,Inner Peace,0.4718609023710944,Well-Being
+Factor5,Serenity,0.4575719768254829,Well-Being
+Factor5,Wellness,0.4424861391406911,Well-Being
+Factor5,Respect,0.4202533602939352,Well-Being
+Factor5,Calmness,0.4161710612417969,Well-Being
+Factor5,Forgiveness,0.41537919761084235,Well-Being
+Factor5,Empathy,0.4019819910548383,Well-Being
