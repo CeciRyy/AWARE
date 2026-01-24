@@ -108,3 +108,5 @@ Detailed instructions for each stage can be found in the `README.md` files locat
 2. Proceed to `value_system_construction/value_system_construction/` to build the dimensions.
 
 3. Finalize with `value_system_validation/` to run the validation scripts.
+
+[!TIP] Performance Note: The total execution time of the pipeline is highly dependent on the volume of the dataset, the concurrency limits of your chosen LLM API service, and the computational resources available for processing high-dimensional embeddings.
